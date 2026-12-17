@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, it } from "vitest";
-import { collectTags, filterLinksByTags } from "./links.js";
+import { collectTags, filterLinksByTags, sortLinksByDate } from "./links.js";
 import { Link } from "./link.js";
 import { Tag } from "./tag.js";
 
@@ -111,6 +111,27 @@ describe("filterLinksByTags", () => {
     [[], null, undefined].forEach((tags) => {
       const result = filterLinksByTags(links, tags);
       assert.equal(result.length, 2, `expected all links for tags=${tags}`);
+    });
+  });
+});
+
+describe("sortLinksByDate", () => {
+  const links = [
+    Link.from({ id: "undated", name: "Undated", url: "https://undated", keywords: ["AI"] })!,
+    Link.from({ id: "older", name: "Older", url: "https://older", keywords: ["AI"], datePublished: "2024-01-01" })!,
+    Link.from({ id: "newer", name: "Newer", url: "https://newer", keywords: ["AI"], datePublished: "2026-01-01" })!,
+    Link.from({ id: "same-a", name: "Same A", url: "https://same-a", keywords: ["AI"], datePublished: "2025-01-01" })!,
+    Link.from({ id: "same-b", name: "Same B", url: "https://same-b", keywords: ["AI"], datePublished: "2025-01-01" })!,
+  ];
+  const originalOrder = links.map((link) => link.id);
+
+  [
+    { order: "asc" as const, expected: ["older", "same-a", "same-b", "newer", "undated"] },
+    { order: "desc" as const, expected: ["newer", "same-a", "same-b", "older", "undated"] },
+  ].forEach(({ order, expected }) => {
+    it(`sorts ${order} with undated links last and equal dates stable`, () => {
+      assert.deepEqual(sortLinksByDate(links, order).map((link) => link.id), expected);
+      assert.deepEqual(links.map((link) => link.id), originalOrder);
     });
   });
 });

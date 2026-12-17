@@ -21,18 +21,21 @@ const linkA = Link.from({
   keywords: ["AI", "Podcast"],
   url: "https://a.example.com",
   name: "AI Podcast Link",
+  datePublished: "2024-01-01",
 });
 
 const linkB = Link.from({
   keywords: ["AI"],
   url: "https://b.example.com",
   name: "AI Only Link",
+  datePublished: "2026-01-01",
 });
 
 const linkC = Link.from({
   keywords: ["History"],
   url: "https://c.example.com",
   name: "History Link",
+  datePublished: "2025-01-01",
 });
 
 const testLinks = [linkA, linkB, linkC];
@@ -133,6 +136,40 @@ describe("HomePage integration", () => {
     expect(hrefs).toContain("https://b.example.com");
     expect(hrefs).toContain("https://c.example.com");
     expect(container.textContent).toContain("Showing 3 links");
+
+    await cleanup();
+  });
+
+  it("sorts by newest date and switches to oldest first", async () => {
+    const { container, cleanup } = await renderAtPath("/links/tags");
+    const externalHrefs = () => Array.from(
+      container.querySelectorAll('a[target="_blank"]')
+    ).map((anchor) => anchor.getAttribute("href"));
+
+    expect(externalHrefs()).toEqual([
+      "https://b.example.com",
+      "https://c.example.com",
+      "https://a.example.com",
+    ]);
+
+    const sortSelect = container.querySelector('[role="combobox"]');
+    expect(sortSelect?.textContent).toBe("Date: newest first");
+
+    await act(async () => {
+      sortSelect?.dispatchEvent(new MouseEvent("mousedown", { bubbles: true }));
+    });
+    const oldestFirst = Array.from(document.querySelectorAll('[role="option"]')).find(
+      (option) => option.textContent === "Date: oldest first"
+    );
+    await act(async () => {
+      oldestFirst?.dispatchEvent(new MouseEvent("click", { bubbles: true }));
+    });
+
+    expect(externalHrefs()).toEqual([
+      "https://a.example.com",
+      "https://c.example.com",
+      "https://b.example.com",
+    ]);
 
     await cleanup();
   });

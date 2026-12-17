@@ -176,6 +176,43 @@ selection uses AND semantics, no selection includes every link, and both views d
 exact count of included links. The Sources View then derives its domain membership and counts
 from that filtered set, preserving `INV-011` through `INV-013`.
 
+## Date Sorting
+
+`LinksSection` presents a compact standard-variant selector with newest-first and
+oldest-first options. It defaults to newest first and delegates ordering to the
+`sortLinksByDate` domain helper. Sorting uses `datePublished` (INV-014), never mutates
+the filtered collection, keeps equal-date records stable, and places missing or invalid
+dates last in both directions. Tag filtering still determines membership and counts before
+sorting changes only presentation order.
+
+```mermaid
+flowchart LR
+  Data["Loaded links"] --> Filter["filterLinksByTags"]
+  Selected["Selected tags"] --> Filter
+  Filter --> Sort["sortLinksByDate"]
+  Control["Date newest or oldest"] --> Sort
+  Sort --> List["LinksList"]
+  Filter --> Count["Exact filtered count"]
+```
+
+### Date-Sorting Journey
+
+```mermaid
+sequenceDiagram
+  participant User
+  participant View as LinksSection
+  participant Model as sortLinksByDate
+  participant List as LinksList
+
+  User->>View: Open Links View
+  View->>Model: Sort filtered links newest first
+  Model-->>List: Dated links, then undated links
+  User->>View: Select Date: oldest first
+  View->>Model: Sort the same filtered links ascending
+  Model-->>List: Reordered links with stable ties
+  List-->>User: Oldest dated links first, undated links last
+```
+
 ## Global Footer
 
 The footer is the shared `SiteFooter` from `johnutilsjs/ui`, rendered once in `App.tsx` (inside the `ThemeProvider`, after the `RouterProvider`) so it appears on every route. It shows a centered "Built by John Pfeiffer" line with LinkedIn and GitHub source-link icons; the app passes `repo="links"` so the GitHub link points at this repository. Covered by `app/src/components/siteFooter.test.tsx` (jsdom, `createRoot` + `act`).
