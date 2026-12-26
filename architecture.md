@@ -128,6 +128,36 @@ state and does not consume a recommendation answer.
 - Chat UI behavior: New recommendation answers are prepended above older answers so the newest response stays nearest the request controls.
 - Provider selection does not change the state predicates for `INV-017` or `INV-018`, so no TLA+ predicate change is required.
 
+## Labeller Page
+
+The unlisted `/links/_label` React route accepts a pasted Link JSON object.
+`src/models/label.ts` validates that input and builds one four-level Score
+question for each selected tag. The catalog comes from `collectTags` on the
+currently loaded Links, so it follows the remote content or bundled fallback.
+The browser sends batches of 20 questions, with up to four requests in flight,
+to the monolith's existing generic `POST /api/decisions` endpoint. The model
+checks every answer before the page shows scores and current-tag membership.
+No Links or tags are changed. The route has no navigation link, but its path
+and the generic Decisions endpoint remain discoverable; hiding it is not an
+access control.
+
+```mermaid
+sequenceDiagram
+  participant Person
+  participant Page as Links /links/_label
+  participant Model as Links Labeller model
+  participant API as Monolith /api/decisions
+  participant Jev
+  Person->>Page: Paste Link JSON and choose tags
+  Page->>Model: Validate Link and score current catalog
+  Model->>API: Batched native Score questions
+  API->>Jev: Authenticated Decisions requests
+  Jev-->>API: Scores and probabilities
+  API-->>Model: Native Score answers
+  Model-->>Page: Validated scores and current-tag membership
+  Page-->>Person: Read-only score table
+```
+
 ## Shared Tag Filtering
 
 `TagsMenu` is the shared presentation boundary for tag discovery, active-filter removal,

@@ -2,6 +2,7 @@ import { CssBaseline, ThemeProvider, createTheme } from "@mui/material";
 import { RouterProvider, createBrowserRouter, Outlet } from "react-router-dom";
 import ChatPage from "./components/ChatPage";
 import HomePage from "./components/HomePage";
+import LabelPage from "./components/LabelPage";
 import SourcesPage from "./components/SourcesPage";
 import { SiteFooter } from "johnutilsjs/ui";
 import { Link } from "./models/link";
@@ -44,6 +45,14 @@ const router = createBrowserRouter([
       {
         path: ":app/_chat",
         element: <ChatPage />,
+      },
+      {
+        path: "_label",
+        element: <LabelPage />,
+      },
+      {
+        path: ":app/_label",
+        element: <LabelPage />,
       },
       {
         path: "tags/*",

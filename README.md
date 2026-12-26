@@ -21,6 +21,7 @@ An index of great learning resources - applicable for career development in soft
 - `src/models/`: data models and collection helpers (`tag.js`, `tags.js`, `link.js`, `links.js`).
 - `src/content/`: JSON-LD data sources loaded at runtime.
 - Recommendations: Links View route `/_chat` or `/:app/_chat`; users choose the existing LLM route `POST /links/chat` or Jev via `POST /api/decisions`.
+- Labeller: the unlisted `/links/_label` React page accepts one Link as JSON and calls the generic `POST /api/decisions` Jev gateway. The scoring model lives in `src/models/label.ts`.
 
 ## Content Schema
 
@@ -94,11 +95,20 @@ flowchart TD
   N --> Q[Ask Jev<br/>POST /api/decisions]
   O --> R[Validate ids against loaded links]
   Q --> R
+  C --> S[Unlisted LabelPage route]
+  S --> T[Labeller model<br/>Score questions]
+  T --> Q
 ```
 
 See `architecture.md` for the chat recommendations system and user journey diagrams.
 
 The browser never sends provider credentials or a Jev model; the deployment gateway selects the configured Decisions model. The Jev request uses the gateway's native Choice contract with no more than `255` options, including `none_of_the_above`. Links accepts only a typed Choice answer and recommends at most three canonical links whose probabilities beat the no-match option. Both engines count successful grounded answers toward the same three-answer session limit, while failures and Jev's no-match result do not.
+
+## Labeller page
+
+Open `/links/_label` directly (or `/_label` when running Links at the site root). The route is intentionally absent from application navigation. Paste a complete Link JSON object with a `url` and `name` or `title`. Optionally enter comma-separated canonical tag slugs; leaving them blank scores every tag derived from the currently loaded Links. The page shows each tag's zero-based Jev Score from 0 (unrelated) to 3 (central), confidence, and whether the Link currently has that tag. It does not change Links or tags.
+
+The browser batches Score questions and calls the monolith's generic `POST /api/decisions` endpoint; the monolith continues to own provider credentials and has no Labeller-specific logic. An unlisted route is discoverable in the browser bundle and does not prevent abuse. Protect the generic Decisions endpoint with server-side access controls or rate limits if abuse prevention is required.
 
 ## Summary
 
