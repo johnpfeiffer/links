@@ -5,28 +5,32 @@
   "itemListElement": [
     {
       "@type": "PodcastEpisode",
-      "name": "BBC: Alan Turing",
+      "name": "In Our Time: Alan Turing",
       "url": "https://www.bbc.co.uk/programmes/m000ncmw",
       "archivedAt": "https://web.archive.org/web/20260623091748/https://www.bbc.co.uk/programmes/m000ncmw",
       "datePublished": "2020-10-15",
       "keywords": [
-        "Engineering",
-        "Alan Turing",
         "History",
+        "Engineering",
+        "AI",
+        "Alan Turing",
         "Podcast"
       ]
     },
     {
       "@type": "Article",
-      "name": "IEEE Spectrum: Hans Peter Luhn and the Birth of the Hashing Algorithm",
+      "name": "Hans Peter Luhn and the Birth of the Hashing Algorithm",
       "url": "https://spectrum.ieee.org/tech-history/silicon-revolution/hans-peter-luhn-and-the-birth-of-the-hashing-algorithm",
       "archivedAt": "https://web.archive.org/web/20210726160017/https://spectrum.ieee.org/tech-history/silicon-revolution/hans-peter-luhn-and-the-birth-of-the-hashing-algorithm",
       "datePublished": "2018-01-30",
       "keywords": [
+        "History",
         "Engineering",
         "Hashing",
-        "History",
-        "Algorithms"
+        "Algorithms",
+        "Search",
+        "Hans Peter Luhn",
+        "Article"
       ]
     },
     {
@@ -37,9 +41,11 @@
       "datePublished": "2016-03-13",
       "keywords": [
         "History",
-        "Microsoft",
-        "Gary Kildall",
         "Business",
+        "Operating Systems",
+        "Gary Kildall",
+        "Bill Gates",
+        "Microsoft",
         "Podcast"
       ]
     },
@@ -51,9 +57,13 @@
       "datePublished": "2024-04-21",
       "keywords": [
         "History",
+        "Business",
+        "Operating Systems",
+        "Startup",
+        "Bill Gates",
+        "Paul Allen",
         "Microsoft",
         "Acquired",
-        "Business",
         "Podcast"
       ]
     },
@@ -64,10 +74,12 @@
       "archivedAt": "https://web.archive.org/web/20260212160743/https://guykawasaki.com/steve-wozniak/",
       "datePublished": "2020-02-05",
       "keywords": [
-        "Engineering",
-        "Steve Wozniak",
-        "Apple",
         "History",
+        "Engineering",
+        "Startup",
+        "Steve Wozniak",
+        "Steve Jobs",
+        "Apple",
         "Podcast"
       ]
     },
@@ -79,24 +91,25 @@
       "datePublished": "2014-01-31",
       "keywords": [
         "History",
-        "Netscape",
+        "Business",
+        "Startup",
         "Jim Clark",
         "Marc Andreessen",
-        "Startup",
-        "Business",
+        "Netscape",
         "Podcast"
       ]
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Internet History Podcast: Lou Montulli founding Engineer",
+      "name": "Lou Montulli, Netscape founding engineer",
       "url": "https://www.internethistorypodcast.com/2014/03/chapter-1-supplemental-1-an-interview-with-lou-montulli/",
       "archivedAt": "https://web.archive.org/web/20260606225602/https://www.internethistorypodcast.com/2014/03/chapter-1-supplemental-1-an-interview-with-lou-montulli/",
       "datePublished": "2014-03-06",
       "keywords": [
         "History",
-        "Netscape",
         "Business",
+        "HTTP",
+        "Netscape",
         "Podcast"
       ]
     },
@@ -108,9 +121,11 @@
       "datePublished": "2015-02-16",
       "keywords": [
         "History",
-        "Amazon",
-        "Jeff Bezos",
         "Business",
+        "E-Commerce",
+        "Startup",
+        "Jeff Bezos",
+        "Amazon",
         "Podcast"
       ]
     },
@@ -122,9 +137,12 @@
       "datePublished": "2022-08-16",
       "keywords": [
         "History",
-        "Amazon",
-        "Jeff Bezos",
         "Business",
+        "E-Commerce",
+        "Startup",
+        "Jeff Bezos",
+        "Amazon",
+        "Acquired",
         "Podcast"
       ]
     },
@@ -136,23 +154,34 @@
       "datePublished": "2016-12-31",
       "keywords": [
         "History",
-        "Amazon",
-        "Jeff Bezos",
         "Business",
+        "E-Commerce",
+        "Startup",
+        "VC",
+        "Tom Alberg",
+        "Jeff Bezos",
+        "Amazon",
+        "Acquired",
         "Podcast"
       ]
     },
     {
       "@type": "BlogPosting",
-      "name": "The Untold Origin Story of eBay on cake.co - by Chris MacAskill",
+      "name": "The Untold Origin Story of eBay - by Chris MacAskill",
       "url": "https://web.archive.org/web/20191023202844/https://www.cake.co/conversations/VXHSjBG/the-untold-origin-story-of-ebay-that-i-lived-and-the-times-that-could-have-killed-it",
       "datePublished": "2018-08-14",
       "keywords": [
-        "Engineering",
-        "eBay",
         "History",
+        "Engineering",
+        "E-Commerce",
+        "Startup",
+        "Pierre Omidyar",
+        "Chris MacAskill",
+        "eBay",
+        "General Magic",
         "Blog"
-      ]
+      ],
+      "archivedAt": "https://www.cake.co/conversations/VXHSjBG/the-untold-origin-story-of-ebay-that-i-lived-and-the-times-that-could-have-killed-it"
     },
     {
       "@type": "PodcastEpisode",
@@ -162,22 +191,26 @@
       "datePublished": "2015-05-25",
       "keywords": [
         "History",
-        "eBay",
-        "Startup",
         "Business",
+        "E-Commerce",
+        "Startup",
+        "Pierre Omidyar",
+        "eBay",
         "Podcast"
       ]
     },
     {
       "@type": "BlogPosting",
-      "name": "Alta Vista history by Ernie Smith",
+      "name": "AltaVista history by Ernie Smith",
       "url": "https://tedium.co/2020/12/15/altavista-history-digital-dot-com-domain-name/",
       "archivedAt": "https://web.archive.org/web/20260411122326/https://tedium.co/2020/12/15/altavista-history-digital-dot-com-domain-name/",
       "datePublished": "2020-12-15",
       "keywords": [
         "History",
-        "Alta Vista",
         "Business",
+        "Search",
+        "AltaVista",
+        "Digital Equipment Corporation",
         "Blog"
       ]
     },
@@ -188,23 +221,29 @@
       "datePublished": "2018-07-26",
       "keywords": [
         "History",
-        "Apple",
-        "Steve Jobs",
         "Business",
+        "Startup",
+        "Steve Jobs",
+        "Chris MacAskill",
+        "Apple",
+        "NeXT",
         "Blog"
-      ]
+      ],
+      "archivedAt": "https://www.cake.co/conversations/g4CP6zJ/the-secret-call-to-andy-grove-that-may-have-helped-apple-buy-next"
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Acquired: History of Apple acquiring NeXT which brought back Steve Jobs Podcast",
+      "name": "Acquired: History of Apple acquiring NeXT which brought back Steve Jobs",
       "url": "https://www.acquired.fm/episodes/episode-23-next-live-show-at-the-geekwire-summit",
       "archivedAt": "https://podcasts.apple.com/us/podcast/next-live-show-at-the-geekwire-summit/id1050462261?i=1000428067456",
       "datePublished": "2016-10-23",
       "keywords": [
         "History",
-        "Apple",
-        "Steve Jobs",
         "Business",
+        "Startup",
+        "Steve Jobs",
+        "Apple",
+        "NeXT",
         "Acquired",
         "Podcast"
       ]
@@ -217,8 +256,11 @@
       "datePublished": "2017-09-17",
       "keywords": [
         "History",
-        "AOL",
         "Business",
+        "Dot-Com Bubble",
+        "AOL",
+        "Time Warner",
+        "Acquired",
         "Podcast"
       ]
     },
@@ -230,9 +272,11 @@
       "datePublished": "2017-09-17",
       "keywords": [
         "History",
-        "AOL",
-        "Acquired",
         "Business",
+        "Dot-Com Bubble",
+        "AOL",
+        "Time Warner",
+        "Acquired",
         "Podcast"
       ]
     },
@@ -258,10 +302,15 @@
       "datePublished": "2019-05-04",
       "keywords": [
         "History",
+        "Business",
+        "Career",
+        "AI",
+        "CTO",
         "Kevin Scott",
         "Microsoft",
-        "Business",
-        "CTO",
+        "Google",
+        "LinkedIn",
+        "AdMob",
         "Podcast"
       ]
     },
@@ -275,6 +324,8 @@
         "History",
         "Business",
         "Startup",
+        "Joshua Schachter",
+        "Delicious",
         "Podcast"
       ]
     },
@@ -288,6 +339,10 @@
         "History",
         "Business",
         "Startup",
+        "Engineering",
+        "Decision Making",
+        "Dan McKinley",
+        "Etsy",
         "Podcast"
       ]
     },
@@ -300,21 +355,29 @@
       "keywords": [
         "History",
         "Business",
-        "Etsy",
+        "Engineering",
+        "Architecture",
+        "Decision Making",
         "Startup",
+        "Dan McKinley",
+        "Etsy",
         "Blog"
       ]
     },
     {
       "@type": "Article",
-      "name": "Amazon Prime launched February 2005",
+      "name": "Amazon Prime oral history - launched February 2005",
       "url": "https://www.vox.com/recode/2019/5/3/18511544/amazon-prime-oral-history-jeff-bezos-one-day-shipping",
       "archivedAt": "https://web.archive.org/web/20260714134212/https://www.vox.com/recode/2019/5/3/18511544/amazon-prime-oral-history-jeff-bezos-one-day-shipping",
       "datePublished": "2019-05-03",
       "keywords": [
         "History",
-        "Amazon",
         "Business",
+        "E-Commerce",
+        "Product Management",
+        "Jeff Bezos",
+        "Amazon",
+        "Amazon Prime",
         "Article"
       ]
     },
@@ -326,9 +389,13 @@
       "datePublished": "2006-06-30",
       "keywords": [
         "History",
-        "AWS",
-        "Werner Vogels",
+        "Engineering",
+        "Architecture",
+        "Distributed Systems",
         "Cloud",
+        "Werner Vogels",
+        "AWS",
+        "Amazon",
         "Article"
       ]
     },
@@ -340,9 +407,13 @@
       "datePublished": "2016-07-02",
       "keywords": [
         "History",
-        "AWS",
-        "Andy Jassy",
+        "Engineering",
+        "Architecture",
+        "Infrastructure",
         "Cloud",
+        "Andy Jassy",
+        "AWS",
+        "Amazon",
         "Article"
       ]
     },
@@ -354,9 +425,14 @@
       "datePublished": "2015-01-29",
       "keywords": [
         "History",
-        "AWS",
-        "Andy Jassy",
+        "Business",
+        "Engineering",
+        "Architecture",
+        "Infrastructure",
         "Cloud",
+        "Andy Jassy",
+        "AWS",
+        "Amazon",
         "Article"
       ]
     },
@@ -368,9 +444,15 @@
       "datePublished": "2022-09-05",
       "keywords": [
         "History",
-        "AWS",
-        "Andy Jassy",
+        "Business",
+        "Engineering",
+        "Architecture",
+        "Infrastructure",
         "Cloud",
+        "Andy Jassy",
+        "AWS",
+        "Amazon",
+        "Acquired",
         "Podcast"
       ]
     },
@@ -382,24 +464,33 @@
       "datePublished": "2011-10-12",
       "keywords": [
         "History",
-        "AWS",
-        "Google",
+        "Engineering",
+        "Architecture",
+        "Distributed Systems",
         "Cloud",
+        "Steve Yegge",
+        "AWS",
+        "Amazon",
+        "Google",
         "Blog"
       ]
     },
     {
       "@type": "BlogPosting",
-      "name": "HackerNews comments on Steve Yegge about Amazon and Google",
+      "name": "HN Discussion: Steve Yegge's Google Platforms Rant (Amazon and Google)",
       "url": "https://news.ycombinator.com/item?id=3101876",
       "archivedAt": "https://web.archive.org/web/20260308050735/https://news.ycombinator.com/item?id=3101876",
       "datePublished": "2011-10-12",
       "keywords": [
         "History",
-        "AWS",
-        "Google",
+        "Engineering",
+        "Architecture",
+        "Distributed Systems",
         "Cloud",
-        "Blog"
+        "Steve Yegge",
+        "AWS",
+        "Amazon",
+        "Google"
       ]
     },
     {
@@ -410,10 +501,13 @@
       "datePublished": "2017-05-03",
       "keywords": [
         "History",
+        "Business",
+        "Startup",
+        "Scaling",
+        "Product Management",
         "Brian Chesky",
         "Airbnb",
-        "Business",
-        "Scaling",
+        "Y Combinator",
         "Podcast"
       ]
     },
@@ -425,12 +519,15 @@
       "datePublished": "2017-05-03",
       "keywords": [
         "History",
-        "Brian Chesky",
-        "Airbnb",
         "Business",
         "Startup",
         "Scaling",
-        "Transcript"
+        "Product Management",
+        "Brian Chesky",
+        "Airbnb",
+        "Y Combinator",
+        "Transcript",
+        "Article"
       ]
     },
     {
@@ -441,44 +538,53 @@
       "datePublished": "2017-11-15",
       "keywords": [
         "History",
-        "Stewart Butterfield",
-        "Slack",
-        "Pivots",
         "Business",
         "Startup",
+        "Pivots",
+        "Gaming",
+        "Leadership",
+        "Communication",
+        "Stewart Butterfield",
+        "Slack",
+        "Flickr",
         "Podcast"
       ]
     },
     {
       "@type": "Article",
-      "name": "The Atlantic: How Slack Upended the Workplace (the infinite virtual water-cooler after HipChat)",
+      "name": "How Slack Upended the Workplace (the infinite virtual water-cooler after HipChat)",
       "url": "https://www.theatlantic.com/magazine/archive/2021/11/slack-office-trouble/620173/",
       "archivedAt": "https://web.archive.org/web/20211012102224/https://www.theatlantic.com/magazine/archive/2021/11/slack-office-trouble/620173/",
       "datePublished": "2021-10-12",
       "keywords": [
         "History",
-        "Slack",
         "Culture",
         "Communication",
+        "Slack",
         "Article"
       ]
     },
     {
       "@type": "PodcastEpisode",
-      "name": "History of Datadog Founder Olivier Pomel",
+      "name": "Olivier Pomel (Datadog founder) on building a product users and investors might not understand",
       "url": "https://www.youtube.com/watch?v=PmvHxj8FJhE",
+      "archivedAt": "https://web.archive.org/web/20250920062021/https://www.youtube.com/watch?v=PmvHxj8FJhE&feature=youtu.be",
       "datePublished": "2025-09-19",
       "keywords": [
         "History",
-        "Datadog",
         "Business",
         "Startup",
+        "DevOps",
+        "Product Management",
+        "Scaling",
+        "Olivier Pomel",
+        "Datadog",
         "Podcast"
       ]
     },
     {
       "@type": "Article",
-      "name": "Economics: Migrating from steam power to electricity was not overnight",
+      "name": "Migrating from steam power to electricity was not overnight",
       "url": "https://www.bbc.com/news/business-40673694",
       "archivedAt": "https://web.archive.org/web/20260715171742/https://www.bbc.com/news/business-40673694",
       "datePublished": "2017-08-20",
@@ -487,74 +593,93 @@
         "AI",
         "Business",
         "Economics",
+        "Productivity",
+        "Change Management",
         "Electricity",
         "Steam Power",
         "Tim Harford",
-        "Change Management",
         "Article"
       ]
     },
     {
       "@type": "BlogPosting",
-      "name": "Product Perspective: disruption of steam power to electricity was not overnight",
+      "name": "John Maeda: disruption of steam power to electricity was not overnight",
       "url": "https://maeda.pm/2019/12/19/electricity-versus-steam-power",
       "archivedAt": "https://web.archive.org/web/20231206065627/https://maeda.pm/2019/12/19/electricity-versus-steam-power/",
       "datePublished": "2019-12-19",
       "keywords": [
         "History",
-        "Product",
+        "Product Management",
         "AI",
         "Electricity",
         "Steam Power",
         "Change Management",
+        "John Maeda",
         "Blog"
       ]
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Acquired: Nvidia - The GPU company",
+      "name": "Acquired: NVIDIA - The GPU company",
       "url": "https://www.acquired.fm/episodes/nvidia-the-gpu-company-1993-2006",
       "archivedAt": "https://podcasts.apple.com/us/podcast/nvidia-part-i-the-gpu-company-1993-2006/id1050462261?i=1000606224351",
       "datePublished": "2022-03-27",
       "keywords": [
-        "Nvidia",
-        "AI",
         "History",
+        "Engineering",
+        "Business",
+        "Gaming",
+        "Jensen Huang",
+        "Nvidia",
+        "Acquired",
         "Podcast"
       ]
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Acquired: Nvidia - ML and CUDA and Crypto",
+      "name": "Acquired: NVIDIA - ML and CUDA and Crypto",
       "url": "https://www.acquired.fm/episodes/nvidia-the-machine-learning-company-2006-2022",
       "archivedAt": "https://podcasts.apple.com/us/podcast/nvidia-part-ii-the-machine-learning-company-2006-2022/id1050462261?i=1000606224474",
       "datePublished": "2022-04-20",
       "keywords": [
-        "Nvidia",
-        "Acquired",
-        "Business",
         "History",
+        "Engineering",
+        "Business",
+        "AI",
+        "Machine Learning",
+        "Gaming",
+        "Crypto",
+        "Jensen Huang",
+        "Nvidia",
+        "CUDA",
+        "Acquired",
         "Podcast"
       ]
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Acquired: Nvidia - The Dawn of the AI Era",
+      "name": "Acquired: NVIDIA - The Dawn of the AI Era",
       "url": "https://www.acquired.fm/episodes/nvidia-the-dawn-of-the-ai-era",
       "archivedAt": "https://podcasts.apple.com/us/podcast/nvidia-part-iii-the-dawn-of-the-ai-era-2022-2023/id1050462261?i=1000626913736",
       "datePublished": "2023-09-05",
       "keywords": [
-        "Nvidia",
-        "Acquired",
+        "History",
+        "Engineering",
         "Business",
         "AI",
-        "History",
+        "Machine Learning",
+        "LLM",
+        "Jensen Huang",
+        "Nvidia",
+        "CUDA",
+        "OpenAI",
+        "Acquired",
         "Podcast"
       ]
     },
     {
       "@type": "PodcastEpisode",
-      "name": "New Books Network: Sally Smith Hughes on Genentech: The Beginnings of Biotech (founders and founding)",
+      "name": "Sally Smith Hughes on Genentech: The Beginnings of Biotech",
       "url": "https://newbooksnetwork.com/sally-smith-hughes-genentech-the-beginnings-of-biotech-university-of-chicago-press-2011",
       "archivedAt": "https://podcasts.apple.com/us/podcast/new-books-in-biology-and-evolution/id1600136626?i=1000544860489",
       "datePublished": "2012-12-03",
@@ -563,6 +688,8 @@
         "Business",
         "Startup",
         "BioTech",
+        "Sally Smith Hughes",
+        "Genentech",
         "Podcast"
       ]
     },
@@ -574,10 +701,11 @@
       "datePublished": "2016-10-24",
       "keywords": [
         "History",
-        "Jason Calacanis",
+        "Business",
+        "Startup",
         "Dot-Com Bubble",
         "Silicon Alley",
-        "Web 2.0",
+        "Jason Calacanis",
         "Podcast"
       ]
     },
@@ -589,32 +717,43 @@
       "datePublished": "2024-08-22",
       "keywords": [
         "History",
-        "AWS",
+        "Engineering",
         "Infrastructure",
+        "Distributed Systems",
+        "Performance",
+        "Marc Olson",
+        "AWS",
+        "EBS",
         "Blog"
       ]
     },
     {
       "@type": "Article",
-      "name": "NYT: How Discord, Born From an Obscure Game, Became a Social Hub for Young People (history of Discord)",
+      "name": "How Discord, Born From an Obscure Game, Became a Social Hub for Young People",
       "url": "https://www.nytimes.com/2021/12/29/business/discord-server-social-media.html",
       "archivedAt": "https://web.archive.org/web/20211229080828/https://www.nytimes.com/2021/12/29/business/discord-server-social-media.html",
       "datePublished": "2021-12-29",
       "keywords": [
         "History",
-        "Discord",
+        "Business",
         "Startup",
+        "Gaming",
+        "Communication",
+        "Pivots",
+        "Jason Citron",
+        "Discord",
         "Article"
       ]
     },
     {
       "@type": "Article",
-      "name": "NSA: Capt. Grace Hopper on Future Possibilities - Data, Hardware, Software, and People",
+      "name": "Capt. Grace Hopper on Future Possibilities - Data, Hardware, Software, and People",
       "url": "https://www.nsa.gov/helpful-links/nsa-foia/declassification-transparency-initiatives/historical-releases/view/article/3880193/capt-grace-hopper-on-future-possibilities-data-hardware-software-and-people-1982/",
       "archivedAt": "https://web.archive.org/web/20260610090519/https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/View/Article/3880193/capt-grace-hopper-on-future-possibilities-data-hardware-software-and-people-1982/",
       "datePublished": "1982-08-19",
       "keywords": [
         "History",
+        "Leadership",
         "Grace Hopper",
         "Article"
       ]
@@ -627,8 +766,11 @@
       "datePublished": "2006-08-10",
       "keywords": [
         "History",
+        "Business",
         "Radio",
+        "Patents",
         "Edwin Armstrong",
+        "RCA",
         "Article"
       ]
     },
@@ -640,37 +782,51 @@
       "datePublished": "2024-01-22",
       "keywords": [
         "History",
-        "Novo Nordisk",
-        "Acquired",
         "Business",
+        "Healthcare",
+        "Diabetes",
+        "Novo Nordisk",
+        "Ozempic",
+        "Acquired",
         "Podcast"
       ]
     },
     {
       "@type": "Article",
-      "name": "Salon: Death to the Minotaur - Wizards of the Coast History, Part 1 (John Tynes)",
+      "name": "Death to the Minotaur - Wizards of the Coast History, Part 1 (John Tynes)",
       "url": "https://www.salon.com/2001/03/23/wizards/",
       "archivedAt": "https://web.archive.org/web/20260820031453/https://www.salon.com/2001/03/23/wizards/",
       "datePublished": "2001-03-23",
       "keywords": [
         "History",
-        "Gaming",
-        "Wizards of the Coast",
+        "Business",
         "Startup",
+        "Gaming",
+        "Culture",
+        "John Tynes",
+        "Peter Adkison",
+        "Wizards of the Coast",
+        "Magic: The Gathering",
         "Article"
       ]
     },
     {
       "@type": "Article",
-      "name": "Salon: Death to the Minotaur - Wizards of the Coast History, Part 2 (John Tynes)",
+      "name": "Death to the Minotaur - Wizards of the Coast History, Part 2 (John Tynes)",
       "url": "https://www.salon.com/2001/03/26/wizards_part2/",
       "archivedAt": "https://web.archive.org/web/20260305105725/https://www.salon.com/2001/03/26/wizards_part2/",
       "datePublished": "2001-03-26",
       "keywords": [
         "History",
-        "Gaming",
-        "Wizards of the Coast",
+        "Business",
         "Startup",
+        "Gaming",
+        "Culture",
+        "Brand Management",
+        "John Tynes",
+        "Peter Adkison",
+        "Wizards of the Coast",
+        "Magic: The Gathering",
         "Article"
       ]
     },
@@ -684,7 +840,10 @@
         "History",
         "Business",
         "Healthcare",
+        "Startup",
+        "Judith Faulkner",
         "Epic Systems",
+        "Acquired",
         "Podcast"
       ]
     },
@@ -696,22 +855,44 @@
       "datePublished": "2025-06-02",
       "keywords": [
         "History",
-        "Acquired",
-        "Microsoft",
+        "Business",
+        "Cloud",
         "Steve Ballmer",
+        "Microsoft",
+        "Acquired",
         "Podcast"
       ]
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Peterman Pod: Creator of C++ - Bell Labs, Negative Overhead Abstraction, Mistakes (Bjarne Stroustrup)",
+      "name": "Creator of C++ - Bell Labs, Negative Overhead Abstraction, Mistakes (Bjarne Stroustrup)",
       "url": "https://www.developing.dev/p/creator-of-c-bell-labs-negative-overhead",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-peterman-pod/id1777363835?i=1000768377530",
       "datePublished": "2026-05-18",
       "keywords": [
         "History",
+        "Engineering",
         "Programming Languages",
+        "C++",
         "Bjarne Stroustrup",
+        "Bell Labs",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Turing Award Winner - NSA, Public Key Cryptography, Crypto Wars (Martin Hellman)",
+      "url": "https://www.developing.dev/p/turing-award-winner-nsa-public-key",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/the-peterman-pod/id1777363835?i=1000775630039",
+      "datePublished": "2026-07-06",
+      "keywords": [
+        "History",
+        "Engineering",
+        "Turing Award",
+        "Security",
+        "Cryptography",
+        "Martin Hellman",
+        "NSA",
         "Podcast"
       ]
     },
@@ -723,7 +904,207 @@
       "datePublished": "2026-02-27",
       "keywords": [
         "History",
-        "Medicine",
+        "Healthcare",
+        "Cholesterol",
+        "Statins",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Leslie Lamport (Turing Award winner) on thinking clearly, Paxos vs Raft, and working with Dijkstra",
+      "url": "https://www.developing.dev/p/turing-award-winner-on-working-with",
+      "datePublished": "2026-02-23",
+      "keywords": [
+        "History",
+        "Engineering",
+        "Turing Award",
+        "Algorithms",
+        "Distributed Systems",
+        "Concurrency",
+        "Paxos",
+        "Leslie Lamport",
+        "Edsger Dijkstra",
+        "Podcast"
+      ],
+      "archivedAt": "https://web.archive.org/web/20260609173229/https://www.developing.dev/p/turing-award-winner-on-working-with"
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "13 Minutes to the Moon: Episode 5 - The 4th Astronaut (first mission critical software)",
+      "url": "https://www.bbc.co.uk/programmes/w3csz4dn",
+      "datePublished": "2019-06-12",
+      "keywords": [
+        "History",
+        "Engineering",
+        "Quality",
+        "Apollo 11",
+        "Margaret Hamilton",
+        "Podcast"
+      ],
+      "archivedAt": "https://web.archive.org/web/20261024094823/https://www.bbc.co.uk/programmes/w3csz4dn"
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "SE Radio 215: Gang of Four 20 Years Later",
+      "url": "https://se-radio.net/2014/11/episode-215-gang-of-four-20-years-later",
+      "datePublished": "2014-11-20",
+      "keywords": [
+        "History",
+        "Engineering",
+        "Design Patterns",
+        "Architecture",
+        "Erich Gamma",
+        "Richard Helm",
+        "Ralph Johnson",
+        "Podcast"
+      ],
+      "archivedAt": "https://web.archive.org/web/20260815061903/https://se-radio.net/2014/11/episode-215-gang-of-four-20-years-later/"
+    },
+    {
+      "@type": "Article",
+      "name": "Urchin: Pre-history of Google Analytics",
+      "url": "https://medium.com/urchin-software-corp/urchin-software-corp-89a1f5292999",
+      "archivedAt": "https://archive.is/0rO7m",
+      "datePublished": "2016-09-02",
+      "keywords": [
+        "History",
+        "Engineering",
+        "Business",
+        "Startup",
+        "Analytics",
+        "Urchin",
+        "Google Analytics",
+        "Google",
+        "Article"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Turing Award winner Barbara Liskov interviewed about data abstraction, Dijkstra, and distributed systems",
+      "url": "https://www.developing.dev/p/turing-award-winner-data-abstraction",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/the-peterman-pod/id1777363835?i=1000763787598",
+      "datePublished": "2026-04-27",
+      "keywords": [
+        "History",
+        "Engineering",
+        "Turing Award",
+        "Programming Languages",
+        "Distributed Systems",
+        "Paxos",
+        "Barbara Liskov",
+        "Edsger Dijkstra",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "The Pragmatic Engineer: Software Architecture with Grady Booch (History of UML)",
+      "url": "https://newsletter.pragmaticengineer.com/p/software-architecture-with-grady-booch",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/the-pragmatic-engineer/id1769051199?i=1000679233993",
+      "datePublished": "2024-12-04",
+      "keywords": [
+        "History",
+        "Engineering",
+        "Architecture",
+        "UML",
+        "Grady Booch",
+        "IBM",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "The Pragmatic Engineer: How Kent Beck shapes the software engineering industry",
+      "url": "https://newsletter.pragmaticengineer.com/p/how-kent-beck-shapes-the-software",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/the-pragmatic-engineer/id1769051199?i=1000775036869",
+      "datePublished": "2026-07-01",
+      "keywords": [
+        "History",
+        "Engineering",
+        "Agile",
+        "Extreme Programming",
+        "Testing",
+        "Design Patterns",
+        "AI",
+        "Kent Beck",
+        "Ward Cunningham",
+        "Apple",
+        "Facebook",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Surprises in Computer History and Where Bad Code Comes From (Casey Muratori)",
+      "url": "https://www.developing.dev/p/casey-muratori-surprises-in-computer",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/the-peterman-pod/id1777363835?i=1000789540404",
+      "datePublished": "2026-09-14",
+      "keywords": [
+        "History",
+        "People",
+        "Engineering",
+        "Quality",
+        "Performance",
+        "Career",
+        "Gaming",
+        "Casey Muratori",
+        "Donald Knuth",
+        "Edsger Dijkstra",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Brian Kernighan - Inside Bell Labs, The Best Programmer, Why C Won",
+      "url": "https://www.developing.dev/p/e072-brian-kernighan",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/the-peterman-pod/id1777363835?i=1000798158735",
+      "datePublished": "2026-10-26",
+      "keywords": [
+        "History",
+        "Engineering",
+        "Programming Languages",
+        "Unix",
+        "Brian Kernighan",
+        "Dennis Ritchie",
+        "Bell Labs",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "The Story Behind Creating DNS (Paul Mockapetris)",
+      "url": "https://www.developing.dev/p/e071-paul-mockapetris",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/the-peterman-pod/id1777363835?i=1000797054655",
+      "datePublished": "2026-10-19",
+      "keywords": [
+        "History",
+        "Engineering",
+        "Networking",
+        "DNS",
+        "Distributed Systems",
+        "Scaling",
+        "Paul Mockapetris",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Masters of Scale: Chris Urmson - Let waypoints guide you (Aurora)",
+      "url": "https://mastersofscale.com/let-waypoints-guide-you-chris-urmson/",
+      "archivedAt": "https://web.archive.org/web/20250915010336/https://mastersofscale.com/let-waypoints-guide-you-chris-urmson/",
+      "datePublished": "2022-11-01",
+      "keywords": [
+        "History",
+        "Business",
+        "Startup",
+        "Scaling",
+        "Self-Driving Cars",
+        "Chris Urmson",
+        "Aurora",
+        "Google",
+        "Waymo",
+        "Uber",
         "Podcast"
       ]
     }

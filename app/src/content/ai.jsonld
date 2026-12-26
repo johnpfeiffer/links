@@ -5,132 +5,165 @@
   "itemListElement": [
     {
       "@type": "Article",
-      "name": "Wired: Eight Google Employees Invented Modern AI - Transformers Paper",
+      "name": "Eight Google Employees Invented Modern AI - Transformers Paper",
       "url": "https://www.wired.com/story/eight-google-employees-invented-modern-ai-transformers-paper/",
       "datePublished": "2024-03-20",
       "keywords": [
         "AI",
         "Machine Learning",
         "History",
+        "Transformers",
+        "Google",
         "Article"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261205105036/https://www.wired.com/story/eight-google-employees-invented-modern-ai-transformers-paper/"
     },
     {
       "@type": "PodcastEpisode",
       "name": "Invest Like the Best: The Reality of AI LLM Chat Support - Intercom co-founder Des Traynor",
-      "url": "https://www.joincolossus.com/episodes/54663623/traynor-the-reality-of-ai",
+      "url": "https://colossus.com/episode/traynor-the-reality-of-ai/",
+      "archivedAt": "https://web.archive.org/web/20240629011102/https://www.joincolossus.com/episodes/54663623/traynor-the-reality-of-ai",
       "datePublished": "2023-08-08",
       "keywords": [
         "AI",
         "Business",
+        "LLM",
         "Agents",
+        "Customer Service",
         "Intercom",
+        "Des Traynor",
         "Podcast"
       ]
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Lex Fridman: Gustav Soderstrom on AI in Spotify Music",
+      "name": "Lex Fridman: Gustav Soderstrom (Spotify Chief R&D Officer) on AI in music",
       "url": "https://lexfridman.com/gustav-soderstrom/",
       "datePublished": "2019-07-29",
       "keywords": [
         "AI",
         "Machine Learning",
+        "Gustav Soderstrom",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261124190448/https://lexfridman.com/gustav-soderstrom/"
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Biography of Demis Hassabis co-founder of DeepMind",
+      "name": "The Life of Demis Hassabis (DeepMind co-founder)",
       "url": "https://youtube.com/watch?v=QnpPY5ubgPU",
       "datePublished": "2026-04-03",
       "keywords": [
         "AI",
-        "LLM",
+        "History",
+        "DeepMind",
+        "Demis Hassabis",
+        "Sebastian Mallaby",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260410081132/https://www.youtube.com/watch?v=QnpPY5ubgPU"
     },
     {
       "@type": "VideoObject",
-      "name": "Karpathy high level summary explaining Large Language Models aka LLMs",
+      "name": "Andrej Karpathy: Intro to Large Language Models",
       "url": "https://m.youtube.com/watch?v=zjkBMFhNj_g",
       "datePublished": "2023-11-22",
       "keywords": [
         "AI",
         "LLM",
-        "Karpathy",
+        "Security",
+        "Andrej Karpathy",
         "Video"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20250125114557/https://m.youtube.com/watch?v=zjkBMFhNj_g"
     },
     {
       "@type": "Article",
-      "name": "Shanahan: stochastic token generation - deanthropomorphize the illusion",
+      "name": "Murray Shanahan: Talking about Large Language Models - deanthropomorphizing stochastic token generation",
       "url": "https://dl.acm.org/doi/pdf/10.1145/3624724",
       "datePublished": "2024-01-25",
       "keywords": [
         "AI",
         "LLM",
+        "Philosophy",
+        "Murray Shanahan",
         "Article"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20240819210354/https://dl.acm.org/doi/pdf/10.1145/3624724"
     },
     {
       "@type": "Article",
-      "name": "Apple AI researchers question OpenAI's claims about o1's reasoning capabilities - not logical",
+      "name": "Apple's GSM-Symbolic study questions OpenAI's o1 reasoning claims",
       "url": "https://the-decoder.com/apple-ai-researchers-question-openais-claims-about-o1s-reasoning-capabilities/",
       "datePublished": "2024-10-12",
       "keywords": [
         "AI",
         "LLM",
+        "Evals",
+        "Apple",
+        "OpenAI",
         "Article"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261214091355/https://the-decoder.com/apple-ai-researchers-question-openais-claims-about-o1s-reasoning-capabilities/"
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Invest Like the Best: 2024-03 Aravind Srinivas (founder of Perplexity) on Building an Answer Engine",
-      "url": "https://joincolossus.com/episode/srinivas-building-an-answer-engine/",
+      "name": "Invest Like the Best: Aravind Srinivas (founder of Perplexity) on Building an Answer Engine",
+      "url": "https://colossus.com/episode/srinivas-building-an-answer-engine/",
       "archivedAt": "https://podcasts.apple.com/us/podcast/invest-like-the-best-with-patrick-oshaughnessy/id1154105909?i=1000648050144",
       "datePublished": "2024-03-05",
       "keywords": [
         "AI",
+        "LLM",
+        "Search",
         "Perplexity",
+        "Aravind Srinivas",
         "Podcast"
       ]
     },
     {
       "@type": "PodcastEpisode",
       "name": "Invest Like the Best: Bill Gurley and Michael Mauboussin on Putting Theory into Practice - VCs on AI",
-      "url": "https://joincolossus.com/episode/mauboussin-a-meeting-of-the-minds/",
+      "url": "https://colossus.com/episode/mauboussin-a-meeting-of-the-minds/",
       "archivedAt": "https://podcasts.apple.com/us/podcast/invest-like-the-best-with-patrick-oshaughnessy/id1154105909?i=1000653305035",
       "datePublished": "2024-04-23",
       "keywords": [
         "AI",
         "Business",
         "VC",
+        "Bill Gurley",
+        "Michael Mauboussin",
         "Podcast"
       ]
     },
     {
       "@type": "VideoObject",
-      "name": "AI engineer Patrick Dougherty with Practical tips on AI Agents in Production",
+      "name": "How to Build AI Agents that Actually Work (Patrick Dougherty)",
       "url": "https://youtube.com/watch?v=7MiFIhlkBoE&list=PLcfpQ4tk2k0VetQVGT1EqTbcr-qcgbfFs&index=4&pp=iAQB",
       "datePublished": "2025-02-22",
       "keywords": [
         "AI",
         "Agents",
+        "SQL",
+        "Context Engineering",
+        "Rasgo",
+        "Patrick Dougherty",
         "Video"
       ]
     },
     {
       "@type": "PodcastEpisode",
-      "name": "No Priors How AI changes the economy with Cloudfare CEO Matthew Prince",
+      "name": "No Priors: How AI changes the economy with Cloudflare CEO Matthew Prince",
       "url": "https://www.youtube.com/watch?v=ZttW75ys0BQ&list=PLMKa0PxGwad7jf8hwwX8w5FHitXZ1L_h1&index=10",
       "datePublished": "2025-08-07",
       "keywords": [
         "AI",
         "Economics",
         "Cloudflare",
+        "Matthew Prince",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260809070922/https://www.youtube.com/watch?trk=public_post_comment-text&v=ZttW75ys0BQ"
     },
     {
       "@type": "PodcastEpisode",
@@ -142,56 +175,72 @@
         "AI",
         "Business",
         "Economics",
+        "Data Centers",
+        "Paul Kedrosky",
         "Podcast"
       ]
     },
     {
       "@type": "Article",
-      "name": "How Carta pragmatically ramped up using AI agents by solving internal business needs",
+      "name": "The Dynamic Context Problem - Inside Carta's Internal Agents",
       "url": "https://www.firstround.com/ai/carta",
       "datePublished": "2025-07-22",
       "keywords": [
         "AI",
         "Business",
+        "LLM",
         "Agents",
         "Workflow",
+        "Context Engineering",
+        "Carta",
+        "Jayant Tikmani",
+        "Vrushali Paunikar",
         "Article"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261002231557/https://www.firstround.com/ai/carta"
     },
     {
       "@type": "BlogPosting",
-      "name": "Creator of Redis (antirez) explains: judicious use of tools (llm) for maximum coding impact",
+      "name": "antirez (Redis creator): Coding with LLMs in the summer of 2025 (an update) - judicious tool use for maximum coding impact",
       "url": "https://antirez.com/news/154",
       "datePublished": "2025-07-20",
       "keywords": [
         "AI",
         "Coding",
+        "LLM",
+        "Salvatore Sanfilippo",
         "Blog"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261030080113/https://antirez.com/news/154"
     },
     {
       "@type": "BlogPosting",
-      "name": "A clever approach to using agents by combining models (sort of MoE at agent runtime)",
+      "name": "XBOW: Alloy Agents - Scaling Autonomous Vulnerability Detection (combining models, sort of MoE at agent runtime)",
       "url": "https://xbow.com/blog/alloy-agents/",
       "archivedAt": "https://web.archive.org/web/20260819000435/https://xbow.com/blog/alloy-agents",
       "datePublished": "2025-07-17",
       "keywords": [
         "AI",
         "Coding",
+        "LLM",
         "Agents",
+        "Security",
+        "XBOW",
         "Blog"
       ]
     },
     {
       "@type": "BlogPosting",
-      "name": "Pragmatic coders are getting utility from LLMs by Thomas Ptacek",
+      "name": "Thomas Ptacek: My AI Skeptic Friends Are All Nuts - pragmatic coders are getting utility from LLMs",
       "url": "https://fly.io/blog/youre-all-nuts/",
       "archivedAt": "https://web.archive.org/web/20260902071741/https://fly.io/blog/youre-all-nuts/",
       "datePublished": "2025-06-02",
       "keywords": [
         "AI",
         "Coding",
+        "LLM",
         "Agents",
+        "Thomas Ptacek",
         "Blog"
       ]
     },
@@ -202,10 +251,15 @@
       "datePublished": "2025-09-10",
       "keywords": [
         "AI",
+        "LLM",
         "Engineering",
         "Architecture",
+        "Inference",
+        "Thinking Machines Lab",
+        "Horace He",
         "Article"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261216041828/https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/"
     },
     {
       "@type": "Article",
@@ -215,8 +269,10 @@
       "datePublished": "2023-06-20",
       "keywords": [
         "AI",
+        "LLM",
         "Engineering",
         "Architecture",
+        "RAG",
         "Article"
       ]
     },
@@ -228,6 +284,7 @@
       "datePublished": "2023-10-30",
       "keywords": [
         "AI",
+        "LLM",
         "Engineering",
         "Architecture",
         "Article"
@@ -235,7 +292,7 @@
     },
     {
       "@type": "Article",
-      "name": "Inference optimization using speculative decoding - spending more infra and inference to guess at probabilistic tokens",
+      "name": "Google Research: Looking back at speculative decoding - spending extra inference compute to guess probabilistic tokens",
       "url": "https://research.google/blog/looking-back-at-speculative-decoding/",
       "datePublished": "2024-12-06",
       "keywords": [
@@ -243,21 +300,27 @@
         "LLM",
         "Engineering",
         "Architecture",
+        "Inference",
+        "Google",
         "Article"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261206035839/https://research.google/blog/looking-back-at-speculative-decoding/"
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio interviews Sahaj Garg CTO of wispr.ai on low latency voice AI",
+      "name": "SE Radio 703: Sahaj Garg (CTO, wispr.ai) on low latency voice AI",
       "url": "https://se-radio.net/2026/01/se-radio-703-sahaj-garg-on-low-latency-ai/",
       "datePublished": "2026-01-14",
       "keywords": [
         "AI",
         "LLM",
         "Engineering",
-        "CTO",
+        "Latency",
+        "Wispr AI",
+        "Sahaj Garg",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260720004628/https://se-radio.net/2026/01/se-radio-703-sahaj-garg-on-low-latency-ai/"
     },
     {
       "@type": "VideoObject",
@@ -269,20 +332,25 @@
         "LLM",
         "Engineering",
         "History",
+        "Grady Booch",
         "Video"
       ]
     },
     {
       "@type": "BlogPosting",
-      "name": "Simply manage your context - like not leaving debug logs on in prod",
+      "name": "Context-Efficient Backpressure for Coding Agents - manage context like not leaving debug logs on in prod",
       "url": "https://www.humanlayer.dev/blog/context-efficient-backpressure",
       "datePublished": "2025-12-09",
       "keywords": [
         "AI",
         "Coding",
         "Agents",
+        "Context Engineering",
+        "HumanLayer",
+        "Dex Horthy",
         "Blog"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261013232058/https://www.humanlayer.dev/blog/context-efficient-backpressure"
     },
     {
       "@type": "BlogPosting",
@@ -293,8 +361,11 @@
         "AI",
         "Coding",
         "Agents",
+        "Quality",
+        "Mario Zechner",
         "Blog"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261120120424/https://mariozechner.at/posts/2026-03-25-thoughts-on-slowing-the-fuck-down/"
     },
     {
       "@type": "VideoObject",
@@ -304,6 +375,7 @@
       "keywords": [
         "AI",
         "LLM",
+        "Evals",
         "Observability",
         "Agents",
         "Video"
@@ -318,6 +390,11 @@
         "AI",
         "LLM",
         "Agents",
+        "Durable Execution",
+        "Open Source",
+        "ZenML",
+        "Kitaru",
+        "Hamza Tahir",
         "Podcast"
       ]
     },
@@ -329,15 +406,20 @@
       "datePublished": "2026-07-16",
       "keywords": [
         "AI",
+        "LLM",
+        "Coding",
         "Engineering",
         "Productivity",
         "Continuous Delivery",
+        "Observability",
+        "Honeycomb",
+        "Liz Fong-Jones",
         "Blog"
       ]
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Invest Like the Best: Dylan Patel - The Infinite Demand for Tokens, Claude Mythos, and Supply Constraints",
+      "name": "Invest Like the Best: Dylan Patel (founder of SemiAnalysis) - The Infinite Demand for Tokens, Claude Mythos, and Supply Constraints",
       "url": "https://colossus.com/episode/supply-demand-of-tokens/",
       "archivedAt": "https://podcasts.apple.com/us/podcast/invest-like-the-best-with-patrick-oshaughnessy/id1154105909?i=1000763216172",
       "datePublished": "2026-04-23",
@@ -345,6 +427,11 @@
         "AI",
         "Business",
         "LLM",
+        "Infrastructure",
+        "Inference",
+        "Semiconductors",
+        "SemiAnalysis",
+        "Dylan Patel",
         "Podcast"
       ]
     },
@@ -359,8 +446,10 @@
         "Agents",
         "Context Engineering",
         "HumanLayer",
+        "Dex Horthy",
         "Video"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261207062422/https://www.youtube.com/watch?v=rmvDxxNubIg"
     },
     {
       "@type": "PodcastEpisode",
@@ -382,15 +471,16 @@
       "@type": "Article",
       "name": "TensorOps: Emerging Architectures of LLM Applications - stop the JS to see the article (2025 Update)",
       "url": "https://web.archive.org/web/20250708071532/https://www.tensorops.ai/post/emerging-architectures-of-llm-applications-2025-update",
-      "archivedAt": "https://www.tensorops.ai/post/emerging-architectures-of-llm-applications-2025-update",
       "datePublished": "2024-12-08",
       "keywords": [
         "AI",
         "LLM",
+        "Agents",
         "Engineering",
         "Architecture",
         "Article"
-      ]
+      ],
+      "archivedAt": "https://www.tensorops.ai/post/emerging-architectures-of-llm-applications-2025-update"
     },
     {
       "@type": "Article",
@@ -401,12 +491,14 @@
       "keywords": [
         "AI",
         "LLM",
+        "Prompt Engineering",
+        "Interpretability",
         "Article"
       ]
     },
     {
       "@type": "Article",
-      "name": "Modern-Day Oracles or Bullshit Machines (Bergstrom & West): Lesson 1 - Autocomplete in Overdrive",
+      "name": "Modern-Day Oracles or Bullshit Machines (Bergstrom and West): Lesson 1 - Autocomplete in Overdrive",
       "url": "https://thebullshitmachines.com/lesson-1-autocomplete-in-overdrive/index.html",
       "archivedAt": "https://web.archive.org/web/20260726121651/https://thebullshitmachines.com/lesson-1-autocomplete-in-overdrive/index.html",
       "datePublished": "2025-02-05",
@@ -425,7 +517,11 @@
       "keywords": [
         "AI",
         "Startup",
-        "FireworksAI",
+        "Scaling",
+        "Inference",
+        "Open Source",
+        "Fireworks AI",
+        "Lin Qiao",
         "Video"
       ]
     },
@@ -438,6 +534,10 @@
       "keywords": [
         "AI",
         "Agents",
+        "Coding",
+        "Testing",
+        "Context Engineering",
+        "Lada Kesseler",
         "Blog"
       ]
     },
@@ -448,8 +548,11 @@
       "datePublished": "2025-10-09",
       "keywords": [
         "AI",
+        "Machine Learning",
+        "Geoffrey Hinton",
         "Video"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261019100118/https://www.youtube.com/watch?v=jrK3PsD3APk"
     },
     {
       "@type": "PodcastEpisode",
@@ -459,6 +562,7 @@
       "datePublished": "2025-07-23",
       "keywords": [
         "AI",
+        "Engineering",
         "Productivity",
         "Metrics",
         "DX",
@@ -490,8 +594,11 @@
       "keywords": [
         "AI",
         "LLM",
+        "Agents",
+        "Coding",
         "Testing",
         "History",
+        "Extreme Programming",
         "Kent Beck",
         "Podcast"
       ]
@@ -506,6 +613,8 @@
         "AI",
         "LLM",
         "Coding",
+        "Vibe Coding",
+        "History",
         "Amazon",
         "Google",
         "Steve Yegge",
@@ -521,7 +630,12 @@
       "keywords": [
         "AI",
         "LLM",
+        "Agents",
         "Coding",
+        "Context Engineering",
+        "Requirements",
+        "Technical Specifications",
+        "Kiro",
         "AWS",
         "Amit Patel",
         "Podcast"
@@ -537,18 +651,22 @@
         "AI",
         "LLM",
         "Coding",
+        "Vibe Coding",
+        "Quality",
         "Addy Osmani",
         "Podcast"
       ]
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Lenny's Podcast: The future of AI in software development with Inbal Shani",
+      "name": "Lenny's Podcast: The future of AI in software development with Inbal Shani (GitHub CPO)",
       "url": "https://www.lennysnewsletter.com/p/the-future-of-ai-in-software-development",
       "archivedAt": "https://podcasts.apple.com/us/podcast/lennys-podcast-product-career-growth/id1627920305?i=1000637179313",
       "datePublished": "2023-12-01",
       "keywords": [
         "AI",
+        "Coding",
+        "Product Management",
         "GitHub",
         "Copilot",
         "Inbal Shani",
@@ -564,7 +682,11 @@
       "keywords": [
         "AI",
         "LLM",
+        "Agents",
         "Coding",
+        "Evals",
+        "Inference",
+        "Model Training",
         "Windsurf",
         "Varun Mohan",
         "Podcast"
@@ -579,6 +701,8 @@
       "keywords": [
         "AI",
         "Engineering",
+        "Team",
+        "Hiring",
         "Vercel",
         "Lee Robinson",
         "Podcast"
@@ -594,7 +718,8 @@
         "Machine Learning",
         "Yaser Abu-Mostafa",
         "Video"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260825152432/https://www.youtube.com/watch?v=mbyG85GZ0PI"
     },
     {
       "@type": "VideoObject",
@@ -603,10 +728,11 @@
       "datePublished": "2017-08-25",
       "keywords": [
         "AI",
-        "Deep Learning",
+        "Machine Learning",
         "Andrew Ng",
         "Video"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260601065406/https://www.youtube.com/watch?v=n1l-9lIMW7E"
     },
     {
       "@type": "VideoObject",
@@ -616,9 +742,13 @@
       "keywords": [
         "AI",
         "LLM",
+        "Machine Learning",
+        "History",
+        "Google",
         "Jeff Dean",
         "Video"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261018102000/https://www.youtube.com/watch?v=UTTeXZrpMR0"
     },
     {
       "@type": "VideoObject",
@@ -628,10 +758,15 @@
       "keywords": [
         "AI",
         "Agents",
+        "Context Engineering",
+        "Evals",
+        "Observability",
+        "Harbor",
         "LangChain",
         "Harrison Chase",
         "Video"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261019104226/https://www.youtube.com/watch?v=HI2q3ci3Iuc"
     },
     {
       "@type": "PodcastEpisode",
@@ -641,9 +776,13 @@
       "keywords": [
         "AI",
         "Agents",
+        "Coding",
+        "Engineering",
         "Context Engineering",
+        "Geoffrey Huntley",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260711171223/https://linearb.io/dev-interrupted/podcast/inventing-the-ralph-wiggum-loop"
     },
     {
       "@type": "PodcastEpisode",
@@ -653,13 +792,19 @@
       "datePublished": "2023-07-20",
       "keywords": [
         "AI",
+        "Coding",
+        "History",
+        "Amazon",
+        "Google",
+        "Sourcegraph",
+        "Cody",
         "Steve Yegge",
         "Podcast"
       ]
     },
     {
       "@type": "VideoObject",
-      "name": "AI Engineer: Building Closed-Loop Evals for a Multimodal Agent at Scale (Soumya Gupta & Jai Chopra, Uber)",
+      "name": "Building Closed-Loop Evals for a Multimodal Agent at Scale (Soumya Gupta and Jai Chopra, Uber)",
       "url": "https://www.youtube.com/watch?v=31GUkCBD-Uc",
       "archivedAt": "https://web.archive.org/web/20260807155947/https://www.youtube.com/watch?v=31GUkCBD-Uc",
       "datePublished": "2026-07-24",
@@ -667,6 +812,10 @@
         "AI",
         "Agents",
         "Evals",
+        "Engineering",
+        "Architecture",
+        "Scalability",
+        "Production",
         "Uber",
         "Soumya Gupta",
         "Jai Chopra",
@@ -675,7 +824,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "ELC: How Box Builds AI Agents, Redefines Technical Vision, and Balances Speed with Security w/ Ben Kus #230",
+      "name": "ELC 230: How Box Builds AI Agents, Redefines Technical Vision, and Balances Speed with Security (Ben Kus)",
       "url": "https://sfelc.com/podcasts/how-box-builds-ai-agents-redefines-technical-vision-and-balances-speed-with-security-ben-kus-box",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-engineering-leadership-podcast/id1481996448?i=1000723614270",
       "datePublished": "2025-08-26",
@@ -683,6 +832,9 @@
         "AI",
         "Agents",
         "Engineering",
+        "Context Engineering",
+        "Security",
+        "Strategy",
         "Box",
         "Ben Kus",
         "Podcast"
@@ -697,7 +849,11 @@
       "keywords": [
         "AI",
         "LLM",
+        "Agents",
+        "Evals",
         "Legal",
+        "Product Management",
+        "Startup",
         "Harvey",
         "Winston Weinberg",
         "Podcast"
@@ -711,7 +867,10 @@
       "datePublished": "2025-09-25",
       "keywords": [
         "AI",
+        "LLM",
         "Evals",
+        "Product Management",
+        "Requirements",
         "Hamel Husain",
         "Shreya Shankar",
         "Podcast"
@@ -726,7 +885,12 @@
       "keywords": [
         "AI",
         "Agents",
+        "Engineering",
+        "Architecture",
         "Context Engineering",
+        "Prompt Engineering",
+        "Evals",
+        "Search",
         "Anthropic",
         "Blog"
       ]
@@ -740,6 +904,10 @@
       "keywords": [
         "AI",
         "Evals",
+        "Product Management",
+        "Best Practices",
+        "Anti-Patterns",
+        "Trust",
         "Aishwarya Naresh Reganti",
         "Kiriti Badam",
         "Podcast"
@@ -754,6 +922,7 @@
       "keywords": [
         "AI",
         "LLM",
+        "Writing",
         "Article"
       ]
     },
@@ -780,6 +949,9 @@
       "keywords": [
         "AI",
         "Business",
+        "Agents",
+        "Pivots",
+        "Founder Mode",
         "Intercom",
         "Eoghan McCabe",
         "Podcast"
@@ -794,7 +966,9 @@
       "keywords": [
         "AI",
         "Agents",
+        "Coding",
         "DevOps",
+        "Copilot",
         "GitHub",
         "Martin Woodward",
         "Podcast"
@@ -802,14 +976,18 @@
     },
     {
       "@type": "Article",
-      "name": "The Verge: The confusing reality of AI friends",
+      "name": "The confusing reality of AI friends",
       "url": "https://www.theverge.com/c/24300623/ai-companions-replika-openai-chatgpt-assistant-romance",
       "datePublished": "2024-12-03",
       "keywords": [
         "AI",
         "Relationships",
+        "Psychology",
+        "Ethics",
+        "Replika",
         "Article"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261209071751/https://www.theverge.com/c/24300623/ai-companions-replika-openai-chatgpt-assistant-romance"
     },
     {
       "@type": "ScholarlyArticle",
@@ -821,6 +999,8 @@
         "AI",
         "LLM",
         "Security",
+        "Privacy",
+        "Distillation",
         "Paper"
       ]
     },
@@ -833,7 +1013,9 @@
       "keywords": [
         "AI",
         "Agents",
-        "Birgitta Boeckeler",
+        "Coding",
+        "Harness Engineering",
+        "Birgitta Böckeler",
         "Podcast"
       ]
     },
@@ -847,6 +1029,9 @@
         "AI",
         "Context Engineering",
         "LLM",
+        "Agents",
+        "Coding",
+        "HumanLayer",
         "Dex Horthy",
         "Podcast"
       ]
@@ -860,7 +1045,441 @@
       "keywords": [
         "AI",
         "Vibe Coding",
+        "Coding",
         "Video"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Latent Space: OpenRouter - from Seed to Stripe (Alex Atallah and Anjney Midha)",
+      "url": "https://www.latent.space/p/openrouter",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast/id1674008350?i=1000791689725",
+      "datePublished": "2026-09-25",
+      "keywords": [
+        "AI",
+        "Open Source",
+        "Inference",
+        "Security",
+        "Startup",
+        "OpenRouter",
+        "Stripe",
+        "Alex Atallah",
+        "Anjney Midha",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "The Caveman Prompting Challenge with James Barney (MetLife)",
+      "url": "https://home.mlops.community/public/videos/the-caveman-prompting-challenge",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/agentic-conversations-formally-mlops-community/id1505372978?i=1000792584019",
+      "datePublished": "2026-10-01",
+      "keywords": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Prompt Engineering",
+        "FinOps",
+        "James Barney",
+        "MetLife",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "The MAD Podcast: How to Build a Beloved AI Product - Granola CEO Chris Pedregal",
+      "url": "https://podcasts.apple.com/us/podcast/the-mad-podcast-how-ai-gets-built-with-matt-turck/id1722339764?i=1000722943798",
+      "archivedAt": "https://open.spotify.com/episode/4ld6ubPunW0mxrrJZsMVrG",
+      "datePublished": "2025-08-21",
+      "keywords": [
+        "AI",
+        "Startup",
+        "Product Management",
+        "Privacy",
+        "Simplicity",
+        "Evals",
+        "Granola",
+        "Chris Pedregal",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Latent Space: Jev - System One models for prod, not God (Diogo Almeida, TypeSafe AI)",
+      "url": "https://www.latent.space/p/jev",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast/id1674008350?i=1000791005427",
+      "datePublished": "2026-09-21",
+      "keywords": [
+        "AI",
+        "LLM",
+        "Model Training",
+        "Jev",
+        "TypeSafe AI",
+        "Diogo Almeida",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "The Winchester Mystery House Problem in AI Development",
+      "url": "https://home.mlops.community/public/videos/the-winchester-mystery-house-problem-in-ai-development",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/agentic-conversations-formally-mlops-community/id1505372978?i=1000785551986",
+      "datePublished": "2026-08-24",
+      "keywords": [
+        "AI",
+        "LLM",
+        "Agents",
+        "Feedback",
+        "DSPy",
+        "Drew Breunig",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Stop Telling Agents How — Dan Barrett, Raymond Weitekamp and Jose Montes de Oca on OpenProse",
+      "url": "https://www.youtube.com/watch?v=7T-gldvgfpo",
+      "datePublished": "2026-10-18",
+      "keywords": [
+        "AI",
+        "Agents",
+        "Event Driven",
+        "Workflow",
+        "OpenProse",
+        "Video"
+      ],
+      "archivedAt": "https://web.archive.org/web/20261105092206/https://www.youtube.com/watch?v=7T-gldvgfpo"
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Lex Fridman Podcast: Chris Urmson on Self-Driving Cars at Aurora, Google, CMU, and DARPA",
+      "url": "https://lexfridman.com/chris-urmson/",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/lex-fridman-podcast/id1434243584?i=1000445042504",
+      "datePublished": "2019-07-22",
+      "keywords": [
+        "AI",
+        "Self-Driving Cars",
+        "Chris Urmson",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Identity at the Center: Sponsor Spotlight — C1.ai",
+      "url": "https://creators.spotify.com/pod/profile/identity-at-the-center/episodes/451---Sponsor-Spotlight---C1-ai-e3ph74m",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/identity-at-the-center/id1471899975?i=1000792353374",
+      "datePublished": "2026-09-30",
+      "keywords": [
+        "AI",
+        "Agents",
+        "Identity",
+        "Security",
+        "Governance",
+        "C1.ai",
+        "Alex Bovee",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "20VC: Horizontal vs Vertical Agents, Model Routing, the Future of the Inference Market, and Why Founders Should Take Discounts for Tier 1 Firms (Harrison Chase, LangChain)",
+      "url": "https://www.thetwentyminutevc.com/harrison-chase",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/the-twenty-minute-vc-20vc-venture-capital-startup/id958230465?i=1000796777083",
+      "datePublished": "2026-10-18",
+      "keywords": [
+        "AI",
+        "Agents",
+        "VC",
+        "Inference",
+        "Open Source",
+        "LangChain",
+        "Harrison Chase",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "20VC: Is Anthropic's Coding Business Worth $2 Trillion, Should American Enterprises Work With Open-Source Chinese Models, and Why 80-90% of Neo-Labs Die in the Next 18 Months (Eno Reyes, Factory)",
+      "url": "https://www.thetwentyminutevc.com/eno-reyes",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/the-twenty-minute-vc-20vc-venture-capital-startup/id958230465?i=1000786623054",
+      "datePublished": "2026-08-29",
+      "keywords": [
+        "AI",
+        "Coding",
+        "Agents",
+        "Open Source",
+        "Anthropic",
+        "Factory",
+        "Eno Reyes",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Latent Space: AI for the Fortune 2000 - How Tenex Builds an AI-Native SDLC (Alex Lieberman and CJ Hess)",
+      "url": "https://www.latent.space/p/tenex",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast/id1674008350?i=1000797381966",
+      "datePublished": "2026-10-21",
+      "keywords": [
+        "AI",
+        "Agents",
+        "Software Engineering",
+        "Context Engineering",
+        "Incentives",
+        "Tenex",
+        "Alex Lieberman",
+        "CJ Hess",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "name": "DeepMind: Population Based Training of Neural Networks",
+      "url": "https://deepmind.google/blog/population-based-training-of-neural-networks/",
+      "archivedAt": "https://web.archive.org/web/20261018173019/https://deepmind.google/blog/population-based-training-of-neural-networks/",
+      "datePublished": "2017-11-27",
+      "keywords": [
+        "AI",
+        "Machine Learning",
+        "Model Training",
+        "DeepMind",
+        "Blog"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Bloomberg Odd Lots: How Hudson River Trading Actually Uses AI (Iain Dunning)",
+      "url": "https://www.youtube.com/watch?v=ADfpBrl8Avo",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/how-hudson-river-trading-actually-uses-ai/id1056200096?i=1000734391225",
+      "datePublished": "2025-10-31",
+      "keywords": [
+        "AI",
+        "Business",
+        "Machine Learning",
+        "Trading",
+        "Hudson River Trading",
+        "Iain Dunning",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "name": "Interconnects: The Distillation Panic",
+      "url": "https://www.interconnects.ai/p/the-distillation-panic",
+      "archivedAt": "https://web.archive.org/web/20261019223711/https://www.interconnects.ai/p/the-distillation-panic",
+      "datePublished": "2026-05-04",
+      "keywords": [
+        "AI",
+        "Machine Learning",
+        "Distillation",
+        "Model Training",
+        "Open Source",
+        "Blog"
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Lada Kesseler: Augmented Coding - Mapping the Uncharted Territory (AI Talks, empirically learned AI coding patterns)",
+      "url": "https://www.youtube.com/watch?v=_LSK2bVf0Lc",
+      "archivedAt": "https://web.archive.org/web/20260907212412/https://www.youtube.com/watch?v=_LSK2bVf0Lc",
+      "datePublished": "2025-10-01",
+      "keywords": [
+        "AI",
+        "Coding",
+        "Agents",
+        "Context Engineering",
+        "Documentation",
+        "Lada Kesseler",
+        "Video"
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Kurtis Van Gent and Haoyu Wang: Building an Agentic Eval Pipeline - Battle-Tested Lessons (AGNTCon + MCPCon North America, EvalBench)",
+      "url": "https://www.youtube.com/watch?v=0cBJ4X1LS1A",
+      "archivedAt": "https://web.archive.org/web/20261115225156/https://www.youtube.com/watch?v=0cBJ4X1LS1A",
+      "datePublished": "2026-10-23",
+      "keywords": [
+        "AI",
+        "Agents",
+        "Evals",
+        "Testing",
+        "MCP",
+        "Open Source",
+        "EvalBench",
+        "Google",
+        "Kurtis Van Gent",
+        "Haoyu Wang",
+        "Video"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Engineering Unblocked: Lada Kesseler (Logic 20/20) on what a year of hands-on AI coding teaches you about good software",
+      "url": "https://www.swarmia.com/podcast/lada-kesseler-logic2020/",
+      "archivedAt": "https://www.youtube.com/watch?v=OwkLCUq-3hI",
+      "datePublished": "2026-01-19",
+      "keywords": [
+        "AI",
+        "Coding",
+        "Agents",
+        "Context Engineering",
+        "Refactoring",
+        "Documentation",
+        "Lada Kesseler",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "Article",
+      "name": "Augmented Coding Patterns (Lada Kesseler's AI coding patterns catalog)",
+      "url": "https://ai-coding-patterns.dev/",
+      "archivedAt": "https://web.archive.org/web/20261126185846/https://ai-coding-patterns.dev/",
+      "datePublished": null,
+      "keywords": [
+        "AI",
+        "Coding",
+        "Agents",
+        "Context Engineering",
+        "Anti-Patterns",
+        "Best Practices",
+        "Lada Kesseler",
+        "Article"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Dave Nunez (Falconer) - Why Stripe cut 500,000 internal docs down to 5,000 (less-is-more documentation for agentic context)",
+      "url": "https://home.mlops.community/public/videos/why-stripe-cut-500000-internal-docs-down-to-5000",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/agentic-conversations-formally-mlops-community/id1505372978?i=1000801637091",
+      "datePublished": "2026-11-13",
+      "keywords": [
+        "AI",
+        "Agents",
+        "Documentation",
+        "Context Engineering",
+        "Stripe",
+        "Dave Nunez",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "name": "Designing MCP Gateway (Uber's MCP management platform)",
+      "url": "https://www.uber.com/us/en/blog/designing-mcp-gateway/",
+      "archivedAt": "https://web.archive.org/web/20261105193259/https://www.uber.com/us/en/blog/designing-mcp-gateway/",
+      "datePublished": "2026-10-01",
+      "keywords": [
+        "AI",
+        "MCP",
+        "Agents",
+        "Architecture",
+        "Platform Engineering",
+        "Security",
+        "Uber",
+        "Blog"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Latent Space: Harbor - Agents, Benchmarks and Evals (Alex Shaw, Manifest)",
+      "url": "https://latent.space/p/harbor/",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast/id1674008350?i=1000807724534",
+      "datePublished": "2026-12-15",
+      "keywords": [
+        "AI",
+        "Agents",
+        "Evals",
+        "Benchmarks",
+        "Harbor",
+        "Alex Shaw",
+        "Manifest",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Primer on Key Concepts in AI Research from Baseten's Co-Head of Model Training (Charlie O’Neill)",
+      "url": "https://www.developing.dev/p/e078-charlie-oneill",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/the-peterman-pod/id1777363835?i=1000806159069",
+      "datePublished": "2026-12-07",
+      "keywords": [
+        "AI",
+        "Machine Learning",
+        "LLM",
+        "Model Training",
+        "Distillation",
+        "Architecture",
+        "Charlie O’Neill",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Latent Space: AI Benchmarks inside Artificial Analysis v5 - How the AI Leaderboard Got Rebuilt (Micah Hill-Smith and George Cameron)",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast/id1674008350?i=1000805747727",
+      "datePublished": "2026-12-04",
+      "keywords": [
+        "AI",
+        "Agents",
+        "Evals",
+        "Benchmarks",
+        "Inference",
+        "Artificial Analysis",
+        "Micah Hill-Smith",
+        "George Cameron",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Latent Space: The Inference Engineering Masterclass (Philip Kiely and Ali Taha, Baseten)",
+      "url": "https://latent.space/p/inference-eng/",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/the-inference-engineering-masterclass-philip-kiely/id1674008350?i=1000779771651",
+      "datePublished": "2026-08-03",
+      "keywords": [
+        "AI",
+        "LLM",
+        "Engineering",
+        "Architecture",
+        "Inference",
+        "Performance",
+        "Infrastructure",
+        "Philip Kiely",
+        "Ali Taha",
+        "Baseten",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "LLM as a Judge: Evaluating AI Outputs and Agent Behavior",
+      "url": "https://soundcloud.com/linear-digressions/llm-as-a-judge",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/llm-as-a-judge/id941219323?i=1000791942418",
+      "datePublished": "2026-09-28",
+      "keywords": [
+        "AI",
+        "Evals",
+        "LLM",
+        "Agents",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Andrew Moore: Improving AI Systems with Probabilistic Reasoning and Game Theory (ELC 278)",
+      "url": "https://elc.community/public/podcasts/improving-ai-systems-with-probabilistic-reasoning-and-game-theory-w-andrew-moore-lovelace-ai",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/the-engineering-leadership-podcast/id1481996448?i=1000805343069",
+      "datePublished": "2026-12-02",
+      "keywords": [
+        "AI",
+        "Probabilistic Reasoning",
+        "Game Theory",
+        "LLM",
+        "Agents",
+        "Andrew Moore",
+        "Podcast"
       ]
     }
   ]
