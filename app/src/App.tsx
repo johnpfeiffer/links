@@ -1,9 +1,9 @@
 import { CssBaseline, ThemeProvider, createTheme } from "@mui/material";
-import { RouterProvider, createBrowserRouter, defer, Outlet } from "react-router-dom";
+import { RouterProvider, createBrowserRouter, Outlet } from "react-router-dom";
 import ChatPage from "./components/ChatPage";
 import HomePage from "./components/HomePage";
 import SourcesPage from "./components/SourcesPage";
-import Footer from "./components/Footer";
+import { SiteFooter } from "johnutilsjs/ui";
 import { Link } from "./models/link";
 import type { LinkRecord } from "./types";
 
@@ -17,9 +17,9 @@ function loadLinksOnce(): Promise<LinkRecord[]> {
 }
 
 function linksRootLoader() {
-  return defer({
+  return {
     links: loadLinksOnce(),
-  });
+  };
 }
 
 const router = createBrowserRouter([
@@ -82,7 +82,7 @@ export default function App() {
     <ThemeProvider theme={theme}>
       <CssBaseline />
       <RouterProvider router={router} />
-      <Footer />
+      <SiteFooter repo="links" />
     </ThemeProvider>
   );
 }

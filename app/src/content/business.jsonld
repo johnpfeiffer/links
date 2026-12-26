@@ -11,15 +11,16 @@
       "keywords": [
         "Business",
         "Startup",
-        "People Management",
+        "Management",
         "Leadership",
         "Y Combinator",
+        "Jessica Livingston",
         "Book"
       ]
     },
     {
       "@type": "PodcastEpisode",
-      "name": "The Social Radar: Y Combinator's secret weapon with Jessica Livingston",
+      "name": "Lenny's Podcast: The Social Radar - Y Combinator's secret weapon with Jessica Livingston",
       "url": "https://www.lennysnewsletter.com/p/the-social-radar-jessica-livingston",
       "datePublished": "2024-06-27",
       "keywords": [
@@ -28,8 +29,11 @@
         "Decision Making",
         "Y Combinator",
         "Leadership",
+        "Interviewing",
+        "Jessica Livingston",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261025210931/https://www.lennysnewsletter.com/p/the-social-radar-jessica-livingston"
     },
     {
       "@type": "Book",
@@ -40,30 +44,37 @@
         "Business",
         "Startup",
         "Entrepreneurship",
+        "Product Management",
+        "Eric Ries",
         "Book"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261216171315/https://theleanstartup.com/"
     },
     {
       "@type": "BlogPosting",
       "name": "Commoditize Your Complement",
-      "url": "https://www.gwern.net/Complement",
-      "datePublished": null,
+      "url": "https://gwern.net/complement",
+      "datePublished": "2018-03-17",
       "keywords": [
         "Business",
         "Strategy",
         "Open Source",
+        "Economics",
+        "Joel Spolsky",
         "Blog"
-      ]
+      ],
+      "archivedAt": "https://archive.ph/20261014092731/https://gwern.net/complement"
     },
     {
       "@type": "PodcastEpisode",
       "name": "Think Like an Economist: Gains from Trade and Specialization",
       "url": "https://omny.fm/shows/platypus-economics/gains-from-trade-why-ringo-played-the-drums",
-      "archivedAt": "https://art19.com/shows/think-like-an-economist/episodes/abb4af12-01fa-4d8e-b7d5-a387ae9d989a",
+      "archivedAt": "https://betseystevenson.com/podcast/",
       "datePublished": "2020-10-20",
       "keywords": [
         "Business",
         "Economics",
+        "Comparative Advantage",
         "Podcast"
       ]
     },
@@ -76,8 +87,12 @@
         "Business",
         "Economics",
         "Psychology",
+        "Cybernetics",
+        "Accountability",
+        "Dan Davies",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20240704182156/https://www.bloomberg.com/news/audio/2024-06-28/odd-lots-the-theory-on-why-everyone-went-crazy-podcast"
     },
     {
       "@type": "PodcastEpisode",
@@ -90,6 +105,7 @@
         "Naval Ravikant",
         "Philosophy",
         "Success",
+        "Decision Making",
         "Podcast"
       ]
     },
@@ -103,12 +119,14 @@
         "Naval Ravikant",
         "Philosophy",
         "Success",
+        "Accountability",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260912084556/https://nav.al/accountability-leverage"
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Joel Spolsky on Startups, Growth, and Valuation",
+      "name": "SE Radio 373: Joel Spolsky on Startups, Growth, and Valuation",
       "url": "https://se-radio.net/2019/07/episode-373-joel-spolsky-on-startups-growth-and-valuation/",
       "datePublished": "2019-07-18",
       "keywords": [
@@ -117,8 +135,11 @@
         "Startup",
         "CTO",
         "Leadership",
+        "VC",
+        "Growth",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260905110828/https://se-radio.net/2019/07/episode-373-joel-spolsky-on-startups-growth-and-valuation/"
     },
     {
       "@type": "Article",
@@ -132,13 +153,15 @@
         "LinkedIn",
         "Square",
         "Article"
-      ]
+      ],
+      "archivedAt": "https://genius.com/Keith-rabois-lecture-14-how-to-operate-annotated?referent_id=4336630#note-4336630"
     },
     {
       "@type": "PodcastEpisode",
-      "name": "This Week In Startups e1062 with guests Acquired's Ben and David",
-      "url": "https://thisweekinstartups.com/episodes/2aUpnuDXkr8",
-      "datePublished": "2021-05-26",
+      "name": "This Week in Startups e1062: News Roundtable with Acquired's Ben Gilbert and David Rosenthal",
+      "url": "https://podcasts.apple.com/us/podcast/e1062-news-roundtable-acquired-fm-co-hosts-ben-gilbert/id315114957?i=1000475216938",
+      "archivedAt": "https://www.youtube.com/watch?v=LDhsBistb3M",
+      "datePublished": "2020-05-20",
       "keywords": [
         "Business",
         "Analysis",
@@ -148,14 +171,15 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "HBR How venture capital works (Bob Zider 1998)",
+      "name": "How venture capital works by Bob Zider",
       "url": "https://hbr.org/1998/11/how-venture-capital-works",
       "datePublished": "1998-11-01",
       "keywords": [
         "Business",
         "VC",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261115061124/https://hbr.org/1998/11/how-venture-capital-works"
     },
     {
       "@type": "Article",
@@ -166,42 +190,52 @@
         "Business",
         "VC",
         "Article"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260720192926/https://vcstarterkit.substack.com/p/how-vcs-make-money"
     },
     {
       "@type": "VideoObject",
-      "name": "Delian Asparouhov: Inside the Walls of Founders Fund, (how VCs think with interviewer Harry Stebbings)",
+      "name": "20VC: Delian Asparouhov - Inside the Walls of Founders Fund (how VCs think)",
       "url": "https://www.youtube.com/watch?v=ZAScF7kEzOw",
       "datePublished": "2024-07-29",
       "keywords": [
         "Business",
         "VC",
+        "Decision Making",
+        "Delian Asparouhov",
+        "Founders Fund",
         "Video"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260217231203/https://www.youtube.com/watch?v=ZAScF7kEzOw"
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Invest Like the Best: A Conversation with Charlie Munger & John Collison (EP.355)",
-      "url": "https://joincolossus.com/episodes/76168278/munger-a-conversation-with-charlie-munger-john-collison",
+      "name": "Invest Like the Best: A Conversation with Charlie Munger and John Collison (EP.355)",
+      "url": "https://colossus.com/episode/munger-a-conversation-with-charlie-munger-john-collison/",
+      "archivedAt": "https://web.archive.org/web/20240720064950/https://joincolossus.com/episodes/76168278/munger-a-conversation-with-charlie-munger-john-collison",
       "datePublished": "2023-12-05",
       "keywords": [
         "Business",
         "Investing",
         "Charlie Munger",
         "Decision Making",
+        "Berkshire Hathaway",
         "Podcast"
       ]
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Invest Like the Best: Founder vs Investor with Elizabeth Zalman & Jerry Neumann (EP.351)",
-      "url": "https://joincolossus.com/episodes/90886887/zalman-founder-vs-investor",
+      "name": "Invest Like the Best: Founder vs Investor with Elizabeth Zalman and Jerry Neumann (EP.351)",
+      "url": "https://colossus.com/episode/zalman-founder-vs-investor/",
+      "archivedAt": "https://web.archive.org/web/20240813142612/https://joincolossus.com/episodes/90886887/zalman-founder-vs-investor",
       "datePublished": "2023-11-07",
       "keywords": [
         "Business",
         "Startup",
         "VC",
         "Founder",
+        "Elizabeth Zalman",
+        "Jerry Neumann",
         "Podcast"
       ]
     },
@@ -216,6 +250,7 @@
         "Strategy",
         "Open Source",
         "Joel Spolsky",
+        "Economics",
         "Blog"
       ]
     },
@@ -229,6 +264,7 @@
         "Business",
         "Leadership",
         "Management",
+        "Jim Collins",
         "Book"
       ]
     },
@@ -241,6 +277,9 @@
       "keywords": [
         "Business",
         "Strategy",
+        "Metaverse",
+        "Meta",
+        "Mark Zuckerberg",
         "Article"
       ]
     },
@@ -255,6 +294,8 @@
         "Startup",
         "Sales",
         "Graphite",
+        "Product Management",
+        "Tomas Reimers",
         "Podcast"
       ]
     },
@@ -268,6 +309,9 @@
         "Business",
         "Sales",
         "Hiring",
+        "Anthropic",
+        "Chad Peets",
+        "Chris Degnan",
         "Podcast"
       ]
     },
@@ -282,6 +326,7 @@
         "Sales",
         "Hiring",
         "Clay",
+        "Becca Lindquist",
         "Podcast"
       ]
     },
@@ -298,6 +343,7 @@
         "AI",
         "Carta",
         "Peter Walker",
+        "Hiring",
         "Podcast"
       ]
     },
@@ -312,6 +358,7 @@
         "Startup",
         "Product Management",
         "Todd Jackson",
+        "First Round Capital",
         "Podcast"
       ]
     },
@@ -326,6 +373,7 @@
         "Startup",
         "VC",
         "Mike Maples",
+        "Storytelling",
         "Podcast"
       ]
     },
@@ -338,6 +386,7 @@
       "keywords": [
         "Business",
         "Strategy",
+        "Product Management",
         "Article"
       ]
     },
@@ -352,6 +401,7 @@
         "Product Management",
         "AI",
         "Shaun Clowes",
+        "Growth",
         "Podcast"
       ]
     },
@@ -366,6 +416,7 @@
         "Marketing",
         "Product Management",
         "Seth Godin",
+        "Strategy",
         "Podcast"
       ]
     },
@@ -381,6 +432,8 @@
         "Founder",
         "Ramp",
         "Karim Atiyeh",
+        "Fintech",
+        "AI",
         "Podcast"
       ]
     },
@@ -396,6 +449,8 @@
         "AI",
         "Scale AI",
         "Jason Droege",
+        "Meta",
+        "Uber",
         "Podcast"
       ]
     },
@@ -409,6 +464,9 @@
         "Business",
         "AI",
         "Neil Movva",
+        "Semiconductors",
+        "Inference",
+        "Sail Research",
         "Podcast"
       ]
     },
@@ -439,18 +497,21 @@
         "AI",
         "LinkedIn",
         "Tomer Cohen",
+        "Agents",
+        "Change Management",
         "Podcast"
       ]
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Reboot Podcast #45: What's Love Got to Do with It? - Brad Feld & Fred Wilson (candid VC board member and investor dynamics)",
+      "name": "Reboot Podcast #45: What's Love Got to Do with It? - Brad Feld and Fred Wilson (candid VC board member and investor dynamics)",
       "url": "https://www.reboot.io/episode/45-whats-love-got-to-do-with-it-fred-wilson-brad-feld/",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-reboot-podcast/id918963927?i=1000373569252",
       "datePublished": "2016-08-01",
       "keywords": [
         "Business",
         "VC",
+        "Leadership",
         "Brad Feld",
         "Fred Wilson",
         "Jerry Colonna",
@@ -495,6 +556,7 @@
         "Business",
         "Product Management",
         "Investing",
+        "AI",
         "Gokul Rajaram",
         "Podcast"
       ]
@@ -524,6 +586,8 @@
         "Business",
         "Investing",
         "Decision Making",
+        "VC",
+        "Hiring",
         "Sam Hinkie",
         "Podcast"
       ]
@@ -537,6 +601,8 @@
       "keywords": [
         "Business",
         "Entrepreneurship",
+        "AI",
+        "Founder Mode",
         "Shopify",
         "Tobi Lütke",
         "Podcast"
@@ -544,13 +610,14 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Techmeme Ride Home: How To Know When To Kill Your Startup (lessons from a startup shutdown)",
+      "name": "How To Know When To Kill Your Startup (lessons from a startup shutdown)",
       "url": "https://web.archive.org/web/20241119021851/https://www.ridehome.info/show/techmeme-ride-home/bns-how-to-know-when-to-kill-your-startup/",
       "archivedAt": "https://podcasts.apple.com/us/podcast/techmeme-ride-home/id1355212895?i=1000677181602",
       "datePublished": "2024-11-16",
       "keywords": [
         "Business",
         "Startup",
+        "Cara (Borenstein) Marin",
         "Podcast"
       ]
     },
@@ -563,8 +630,10 @@
       "keywords": [
         "Business",
         "Product Management",
-        "Career Development",
+        "Career",
+        "Growth",
         "Bangaly Kaba",
+        "Instagram",
         "Podcast"
       ]
     },
@@ -578,7 +647,343 @@
         "Business",
         "Startup",
         "AI",
+        "Product Management",
         "Anthropic",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "Article",
+      "name": "Crypto Mystery - Where's the $69 Billion Backing the Stablecoin Tether?",
+      "url": "https://www.bloomberg.com/news/features/2021-10-07/crypto-mystery-where-s-the-69-billion-backing-the-stablecoin-tether",
+      "archivedAt": "https://web.archive.org/web/20260723164146/https://www.bloomberg.com/news/features/2021-10-07/crypto-mystery-where-s-the-69-billion-backing-the-stablecoin-tether",
+      "datePublished": "2021-10-07",
+      "keywords": [
+        "Business",
+        "Crypto",
+        "Investing",
+        "Tether",
+        "Article"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Invest Like the Best: Sarah Guo - Funding the Frontier (EP.489)",
+      "url": "https://colossus.com/episode/no-priors-just-conviction/",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/invest-like-the-best-with-patrick-oshaughnessy/id1154105909?i=1000787138184",
+      "datePublished": "2026-09-01",
+      "keywords": [
+        "Business",
+        "Investing",
+        "AI",
+        "VC",
+        "Sarah Guo",
+        "Conviction",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Super Data Science 993: How to Build AI-First Organizations (Jacob Miller and Jeremy Mumford)",
+      "url": "https://www.superdatascience.com/podcast/sds-993-how-to-build-ai-first-organizations-with-jacob-miller-and-jeremy-mumford",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/super-data-science-ml-ai-podcast-with-jon-krohn/id1163599059?i=1000768550121",
+      "datePublished": "2026-05-19",
+      "keywords": [
+        "Business",
+        "AI",
+        "Organization",
+        "Product Management",
+        "Jacob Miller",
+        "Jeremy Mumford",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "20VC: Why AI Cannot Replace Humans in Enterprise, Work Processes Not Models Will Be the Most Valuable Asset in AI, Why Europe Has Lost and Building in the US vs EU (Daniel Dines, UiPath)",
+      "url": "https://www.thetwentyminutevc.com/daniel-dines-3",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/the-twenty-minute-vc-20vc-venture-capital-startup/id958230465?i=1000790894201",
+      "datePublished": "2026-09-21",
+      "keywords": [
+        "Business",
+        "VC",
+        "AI",
+        "UiPath",
+        "Daniel Dines",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Planet Money: Episode 553 - The Dollar at the Center of the World",
+      "url": "https://www.npr.org/sections/money/2017/04/28/526051566/episode-553-the-dollar-at-the-center-of-the-world",
+      "archivedAt": "https://web.archive.org/web/20260819222130/https://www.npr.org/sections/money/2017/04/28/526051566/episode-553-the-dollar-at-the-center-of-the-world",
+      "datePublished": "2017-04-28",
+      "keywords": [
+        "Business",
+        "Economics",
+        "History",
+        "John Maynard Keynes",
+        "Harry Dexter White",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Planet Money Summer School: How America Created GDP and What Goes in It",
+      "url": "https://www.npr.org/2022/07/21/1112752575/summer-school-2-gdp-what-counts",
+      "archivedAt": "https://web.archive.org/web/20250725020319/https://www.npr.org/2022/07/21/1112752575/summer-school-2-gdp-what-counts",
+      "datePublished": "2022-07-21",
+      "keywords": [
+        "Business",
+        "Economics",
+        "History",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "The Indicator from Planet Money: Why the Stock Market is Up While the Economy is Struggling",
+      "url": "https://www.npr.org/2020/05/22/861331371/stocks-are-up-but-the-economys-down",
+      "archivedAt": "https://web.archive.org/web/20251202131750/https://www.npr.org/2020/05/22/861331371/stocks-are-up-but-the-economys-down",
+      "datePublished": "2020-05-22",
+      "keywords": [
+        "Business",
+        "Economics",
+        "Investing",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "Article",
+      "name": "Marketplace: Venture Vocabulary",
+      "url": "https://www.marketplace.org/story/2017/09/07/venture-vocabulary",
+      "archivedAt": "https://web.archive.org/web/20250808105804/https://www.marketplace.org/story/2017/09/07/venture-vocabulary",
+      "datePublished": "2017-09-07",
+      "keywords": [
+        "Business",
+        "VC",
+        "Article"
+      ]
+    },
+    {
+      "@type": "Article",
+      "name": "HowStuffWorks: How Venture Capital Works",
+      "url": "https://money.howstuffworks.com/question398.htm",
+      "archivedAt": "https://web.archive.org/web/20260315072829/https://money.howstuffworks.com/question398.htm",
+      "datePublished": "2000-06-09",
+      "keywords": [
+        "Business",
+        "VC",
+        "Startup",
+        "Article"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "name": "From Pre-Seed to Series C - Startup Funding Rounds Explained",
+      "url": "https://medium.com/the-saas-growth-blog/from-pre-seed-to-series-c-startup-funding-rounds-explained-f6647156e28b",
+      "archivedAt": "https://web.archive.org/web/20250720173437/https://medium.com/the-saas-growth-blog/from-pre-seed-to-series-c-startup-funding-rounds-explained-f6647156e28b",
+      "datePublished": "2017-08-29",
+      "keywords": [
+        "Business",
+        "VC",
+        "Startup",
+        "Blog"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "name": "Both Sides of the Table: How Much Should You Raise in Your VC Round and What is a VC Looking at in Your Model",
+      "url": "https://medium.com/both-sides-of-the-table/how-much-should-you-raise-in-your-vc-round-and-what-is-a-vc-looking-at-in-your-model-3b79ff436b63",
+      "datePublished": "2018-05-29",
+      "keywords": [
+        "Business",
+        "VC",
+        "Startup",
+        "Mark Suster",
+        "Blog"
+      ],
+      "archivedAt": "https://archive.ph/qs8kl"
+    },
+    {
+      "@type": "Article",
+      "name": "Why Software is Eating the World (Marc Andreessen)",
+      "url": "https://a16z.com/why-software-is-eating-the-world/",
+      "archivedAt": "https://web.archive.org/web/20261005214928/https://a16z.com/why-software-is-eating-the-world/",
+      "datePublished": "2011-08-20",
+      "keywords": [
+        "Business",
+        "VC",
+        "Strategy",
+        "Marc Andreessen",
+        "Article"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "name": "Alex Danco: Debt is Coming",
+      "url": "https://alexdanco.com/2020/02/07/debt-is-coming/",
+      "archivedAt": "https://web.archive.org/web/20260817160401/https://alexdanco.com/2020/02/07/debt-is-coming/",
+      "datePublished": "2020-02-07",
+      "keywords": [
+        "Business",
+        "Economics",
+        "VC",
+        "Startup",
+        "Alex Danco",
+        "Blog"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "name": "Interfluidity: Four Functions of Markets",
+      "url": "https://www.interfluidity.com/v2/7333.html",
+      "archivedAt": "https://web.archive.org/web/20260608201117/https://www.interfluidity.com/v2/7333.html",
+      "datePublished": "2020-05-01",
+      "keywords": [
+        "Business",
+        "Economics",
+        "Incentives",
+        "Steve Randy Waldman",
+        "Blog"
+      ]
+    },
+    {
+      "@type": "Article",
+      "name": "How Big Tech Makes Their Billions",
+      "url": "https://www.visualcapitalist.com/how-big-tech-makes-their-billions-2020/",
+      "archivedAt": "https://web.archive.org/web/20260906160224/https://www.visualcapitalist.com/how-big-tech-makes-their-billions-2020/",
+      "datePublished": "2020-07-06",
+      "keywords": [
+        "Business",
+        "Article"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "name": "Reaction Wheel: Your Board of Directors is Probably Going to Fire You",
+      "url": "https://reactionwheel.net/2021/11/your-boards-of-directors-is-probably-going-to-fire-you.html",
+      "archivedAt": "https://web.archive.org/web/20260917194808/https://reactionwheel.net/2021/11/your-boards-of-directors-is-probably-going-to-fire-you.html",
+      "datePublished": "2021-11-22",
+      "keywords": [
+        "Business",
+        "VC",
+        "Startup",
+        "Founder",
+        "Jerry Neumann",
+        "Blog"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Naval Ravikant Play Long-term Games with Long-term People",
+      "url": "https://nav.al/long-term",
+      "archivedAt": "https://web.archive.org/web/20260508072827/https://nav.al/long-term",
+      "datePublished": "2019-03-19",
+      "keywords": [
+        "Business",
+        "Naval Ravikant",
+        "Philosophy",
+        "Success",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "This Week in Startups: The 6 Biggest Mistakes Founders Make with Coach and Former VC Jerry Colonna",
+      "url": "https://web.archive.org/web/20140113204226/http://thisweekinstartups.com/thisweekin-startups/advice-biggest-mistakes-founders-startups-jerry-colonna/",
+      "datePublished": "2013-09-03",
+      "keywords": [
+        "Business",
+        "VC",
+        "Startup",
+        "Founder",
+        "Jerry Colonna",
+        "Podcast"
+      ],
+      "archivedAt": "http://thisweekinstartups.com/thisweekin-startups/advice-biggest-mistakes-founders-startups-jerry-colonna/"
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Cautionary Tales: Buried by the Wall Street Crash",
+      "url": "https://timharford.com/2019/12/cautionary-tales-ep-5-buried-by-the-wall-street-crash/",
+      "archivedAt": "https://web.archive.org/web/20250118102401/https://timharford.com/2019/12/cautionary-tales-ep-5-buried-by-the-wall-street-crash/",
+      "datePublished": "2019-12-06",
+      "keywords": [
+        "Business",
+        "Economics",
+        "Investing",
+        "Irving Fisher",
+        "John Maynard Keynes",
+        "Tim Harford",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Bloomberg Odd Lots: Why Treasuries Became Risky Again",
+      "url": "https://www.bloomberg.com/news/audio/2026-10-05/odd-lots-why-treasuries-became-risky-again-podcast",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/odd-lots/id1056200096?i=1000793205106",
+      "datePublished": "2026-10-05",
+      "keywords": [
+        "Business",
+        "Economics",
+        "Investing",
+        "Risk Management",
+        "Carolin Pflueger",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Invest Like the Best: Martin Casado on Frontier Model Economics, AI's Slowdown, and the Cursor Deal",
+      "url": "https://colossus.com/episode/the-productive-investor/",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/invest-like-the-best-with-patrick-oshaughnessy/id1154105909?i=1000799776285",
+      "datePublished": "2026-11-04",
+      "keywords": [
+        "Business",
+        "Investing",
+        "VC",
+        "AI",
+        "Economics",
+        "Martin Casado",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Latent Space: Cristina Cordova (Linear COO) on steering a startup to enterprise success and the pivot into AI",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_linear_says_issue_tracking_is_dead_cristina_cordova_coo",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast/id1674008350?i=1000803024910",
+      "datePublished": "2026-11-19",
+      "keywords": [
+        "Business",
+        "Startup",
+        "AI",
+        "Sales",
+        "Agents",
+        "Linear",
+        "Cristina Cordova",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Latent Space: Inside Ode with Anthropic's $1.5B AI Services Bet - Forward Deployed Engineering (Eddie Siegel and Hugh Wimberly)",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast/id1674008350?i=1000805757926",
+      "datePublished": "2026-12-04",
+      "keywords": [
+        "Business",
+        "AI",
+        "Forward Deployed Engineering",
+        "AI Services",
+        "Sales",
+        "Ode",
+        "Anthropic",
+        "Eddie Siegel",
+        "Hugh Wimberly",
         "Podcast"
       ]
     }

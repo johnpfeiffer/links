@@ -23,7 +23,7 @@ jobs:
           command: |
             source "$BASH_ENV"
             uv init --bare
-            uv add --dev tlaplus-cli
+            uv add --dev tlaplus-cli==0.8.1
             uv run tla --version
             uv run tla tools install
             uv run tla check-java
